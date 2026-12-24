@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cruzzanna Hernandez — Paid Social, Integrated Campaigns &amp; Go-To-Market</title>
-  <meta name="description" content="Portfolio of Cruzzanna Hernandez — Campaign Manager for Hulu &amp; Disney+ at Publicis Media with NFL (Los Angeles Chargers) and NBA (Los Angeles Clippers) live brand activation experience.">
-  <meta name="theme-color" content="#FFFFFF">
+  <title>Cruzzanna Hernandez | Paid Social, Streaming &amp; Live Sports</title>
+  <meta name="description" content="Portfolio of Cruzzanna Hernandez, Campaign Manager for Hulu &amp; Disney+ at Publicis Media, with live sports experience across the Los Angeles Chargers and Los Angeles Clippers.">
+  <meta name="theme-color" content="#F1EDE5">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
         var params = new URLSearchParams(window.location.search);
         var q = params.get('theme');
         var saved = null;
-        try { saved = localStorage.getItem('cruzzanna_theme'); } catch (e) {}
+        try { saved = localStorage.getItem('cruzzanna_v4_theme'); } catch (e) {}
         var theme = (q === 'dark' || q === 'light') ? q : ((saved === 'dark' || saved === 'light') ? saved : 'light');
         document.documentElement.setAttribute('data-theme', theme);
       } catch (e) {
@@ -28,133 +28,93 @@
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <!-- STICKY HEADER -->
-  <header class="site-header" id="site-header">
+  <!-- SINGLE-ROW HEADER -->
+  <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="Cruzzanna Hernandez home">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-name">Cruzzanna Hernandez</span>
-      </a>
+      <a href="#top" class="wordmark" aria-label="Cruzzanna Hernandez home">Cruzzanna Hernandez</a>
 
-      <nav class="main-nav" aria-label="Primary navigation">
-        <a href="#work">Work</a>
-        <a href="#playbook">Playbook</a>
-        <a href="#experience">Experience</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-      </nav>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#tools">Tools</a>
+          <a href="#experience">Experience</a>
+          <a href="#about">About</a>
+        </nav>
 
-      <div class="header-actions">
         <button
           type="button"
-          class="theme-toggle"
+          class="theme-btn"
           id="theme-toggle"
-          aria-label="Switch color theme"
+          aria-label="Switch to night mode"
           aria-pressed="false"
+          title="Toggle Day / Night mode"
         >
-          <span class="theme-icon theme-icon-sun" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2"></path><path d="M12 20v2"></path>
-              <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
-              <path d="M2 12h2"></path><path d="M20 12h2"></path>
-              <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          <span class="icon-moon" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/>
             </svg>
           </span>
-          <span class="theme-icon theme-icon-moon" aria-hidden="true">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          <span class="icon-sun" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6"/>
             </svg>
           </span>
-          <span class="theme-label" id="theme-label">Dark</span>
         </button>
 
-        <a href="#contact" class="btn btn-primary btn-sm header-cta">Get in Touch</a>
-
         <button
           type="button"
-          class="mobile-menu-btn"
-          id="mobile-menu-btn"
-          aria-label="Open navigation menu"
+          class="mobile-nav-btn"
+          id="mobile-nav-btn"
+          aria-label="Open menu"
           aria-expanded="false"
           aria-controls="mobile-nav"
         >
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <line x1="3" y1="7" x2="21" y2="7"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="17" x2="21" y2="17"></line>
-          </svg>
+          Menu
         </button>
       </div>
     </div>
 
-    <div class="mobile-nav" id="mobile-nav" hidden>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
       <div class="container mobile-nav-inner">
         <a href="#work">Work</a>
-        <a href="#playbook">Playbook</a>
+        <a href="#tools">Tools</a>
         <a href="#experience">Experience</a>
         <a href="#about">About</a>
-        <a href="#contact">Contact</a>
-        <div class="mobile-nav-cta">
-          <a href="#contact" class="btn btn-primary btn-sm">Get in Touch</a>
-        </div>
       </div>
-    </div>
+    </nav>
   </header>
 
   <main id="main-content">
-    <!-- SECTION 1: HERO & SCALE PROOF STRIP -->
-    <section class="hero-section" id="top">
+    <!-- 01. COMPACT HERO SPREAD -->
+    <section class="hero">
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
-            <div class="status-badge">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>Los Angeles, CA &middot; Open to Campaign &amp; GTM Roles</span>
-            </div>
-
-            <h1 class="hero-title">
-              Connecting audiences at scale across <span class="accent-text">paid social, streaming, and live sports</span>.
+            <p class="hero-role">Campaign Manager | Client: Hulu &amp; Disney+ &middot; Publicis Media</p>
+            <h1 class="hero-headline">
+              Media strategy, product testing, and <span class="nowrap">live-brand</span> execution.
             </h1>
-
-            <p class="hero-subtitle">
-              Campaign Manager at <strong>Publicis Media</strong> driving full-funnel paid social launches for <strong>Hulu &amp; Disney+</strong> across 8 platforms — backed by hands-on experiential and membership execution with the <strong>Los Angeles Chargers (NFL)</strong> and <strong>Los Angeles Clippers (NBA)</strong>.
+            <p class="hero-intro">
+              I plan and run full-funnel paid social campaigns and beta ad product tests across eight platforms for Hulu &amp; Disney+ entertainment releases, evergreen subscriber acquisition, and marquee live sports tentpoles. Before moving agency-side, I spent nearly two seasons working NFL days with the Los Angeles Chargers and NBA game nights center-court with the Los Angeles Clippers.
             </p>
 
-            <div class="hero-ctas">
-              <a href="#work" class="btn btn-primary btn-lg">
-                <span>View Case Studies</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </a>
+            <div class="hero-meta">
+              <span class="meta-clock" id="la-clock" aria-live="off">Los Angeles, CA &middot; --:-- PT</span>
+              <span class="meta-sep" aria-hidden="true">/</span>
+              <a href="mailto:cruzzannamh@gmail.com" class="inline-link">cruzzannamh@gmail.com</a>
+              <span class="meta-sep" aria-hidden="true">/</span>
               <a
                 href="https://www.linkedin.com/in/cruzzannahernandez/"
-                class="btn btn-secondary btn-lg"
+                class="inline-link"
                 target="_blank"
                 rel="noopener noreferrer"
-              >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
-                </svg>
-                <span>LinkedIn</span>
-              </a>
-            </div>
-
-            <div class="pedigree-strip" aria-label="Career highlights">
-              <span class="pedigree-label">Experience across</span>
-              <div class="pedigree-names">
-                <span>Publicis Media &middot; Hulu &amp; Disney+</span>
-                <span class="sep" aria-hidden="true">/</span>
-                <span>LA Chargers (NFL)</span>
-                <span class="sep" aria-hidden="true">/</span>
-                <span>LA Clippers (NBA)</span>
-              </div>
+              >LinkedIn &#8599;</a>
             </div>
           </div>
 
-          <div class="hero-media">
-            <div class="portrait-frame">
+          <div class="hero-aside">
+            <figure class="portrait-frame">
               <img
                 src="assets/headshot.webp"
                 alt="Studio portrait of Cruzzanna Hernandez wearing a black blazer"
@@ -162,620 +122,604 @@
                 height="667"
                 class="portrait-img"
               >
-              <div class="portrait-caption">
-                <span class="caption-role">Campaign Manager</span>
-                <span class="caption-meta">Hulu &amp; Disney+ &middot; Paid Social &amp; GTM</span>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4-STAT SCALE PROOF STRIP -->
-        <div class="proof-strip" aria-label="Key career scale metrics">
-          <div class="proof-stat">
-            <div class="proof-value">$2M</div>
-            <div class="proof-label">Avg. Budgets</div>
-            <div class="proof-sub">Full-delivery paid social pacing</div>
-          </div>
-          <div class="proof-stat">
-            <div class="proof-value">40+</div>
-            <div class="proof-label">Streaming Releases</div>
-            <div class="proof-sub">Hulu &amp; Disney+ Brand &amp; Originals</div>
-          </div>
-          <div class="proof-stat">
-            <div class="proof-value">540+</div>
-            <div class="proof-label">NBA Activations</div>
-            <div class="proof-sub">42 home games &middot; 13 promos/game</div>
-          </div>
-          <div class="proof-stat">
-            <div class="proof-value">45,000+</div>
-            <div class="proof-label">Member Gifting Rollout</div>
-            <div class="proof-sub">Annual NFL STM gift pitch &amp; delivery</div>
+            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: SELECTED WORK (4 INTERACTIVE CASE STUDIES) -->
-    <section class="section" id="work">
+    <!-- 02. SELECTED WORK: ULTRA-CLEAN 4-ROW INDEX -->
+    <section class="section" id="work" aria-labelledby="work-heading">
       <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Selected Work</div>
-          <h2 class="section-title">Four case studies spanning paid social scale, live sports, and AI workflows.</h2>
-          <p class="section-desc">
-            Select any project to review the challenge, my role, execution playbook, and measurable impact. All agency work is presented strictly NDA-safe.
-          </p>
+        <div class="section-bar">
+          <div class="section-bar-left">
+            <span class="section-kicker">Selected Work</span>
+            <h2 class="section-heading" id="work-heading">Four case studies across streaming, live sports, and workflow systems.</h2>
+          </div>
+          <p class="section-note">Select any row to open the full case study.</p>
         </div>
 
-        <div class="work-grid">
-          <!-- CARD 01: PUBLICIS MEDIA (HULU & DISNEY+) -->
+        <div class="work-list">
+          <!-- 01 HULU & DISNEY+ -->
           <article
-            class="case-card"
+            class="work-row"
             data-case="publicis"
             tabindex="0"
             role="button"
-            aria-label="Open Case Study 01: Publicis Media — Streaming and Live Sports Paid Social Scale"
+            aria-label="Open Case Study 01: Hulu &amp; Disney+ Paid Social &amp; Live Sports"
           >
-            <div class="case-media case-media-graphic">
-              <div class="graphic-publicis" aria-hidden="true">
-                <div class="gp-top">
-                  <span class="gp-badge">HULU &amp; DISNEY+</span>
-                  <span class="gp-meta">8 SOCIAL CHANNELS &middot; 50+ FORMATS</span>
-                </div>
-                <div class="gp-channels">
-                  <span>Meta</span>
-                  <span>TikTok</span>
-                  <span>Snapchat</span>
-                  <span>Pinterest</span>
-                  <span>Reddit</span>
-                  <span>X</span>
-                  <span>LinkedIn</span>
-                  <span>Discord</span>
-                </div>
-                <div class="gp-sports">
-                  <div class="gp-sports-label">DISNEY+ LIVE SPORTS TENTPOLES</div>
-                  <div class="gp-sports-pills">
-                    <span>Monday Night Football</span>
-                    <span>College Football</span>
-                    <span>NBA on Christmas Day</span>
-                  </div>
-                </div>
-                <div class="gp-footer">
-                  <div class="gp-kpi"><strong>$2M</strong><span>Avg. Budget</span></div>
-                  <div class="gp-kpi"><strong>40+</strong><span>Campaigns</span></div>
-                  <div class="gp-kpi"><strong>6+</strong><span>Beta Partners</span></div>
-                </div>
-              </div>
-              <span class="case-index">01</span>
-            </div>
-            <div class="case-body">
-              <div class="case-meta">
-                <span class="case-org">Publicis Media &middot; Client: Hulu &amp; Disney+</span>
-                <span class="case-tag">Paid Social &amp; GTM</span>
-              </div>
-              <h3 class="case-title">Streaming &amp; Live Sports Paid Social Scale</h3>
-              <p class="case-summary">
-                Full-funnel paid social planning, 50+ format ad trafficking, beta ad product launches, and Brand Lift measurement across 8 platforms for 40+ releases and evergreen Subscriber Acquisition.
+            <span class="work-idx" aria-hidden="true">01</span>
+            <div class="work-main">
+              <div class="work-org">Publicis Media &middot; Campaign Manager | Client: Hulu &amp; Disney+</div>
+              <h3 class="work-title">Hulu &amp; Disney+ Paid Social &amp; Live Sports</h3>
+              <p class="work-summary">
+                Full-funnel paid social planning across 8 platforms, 50+ format QA, beta ad product pilots with 6+ partners, Brand Lift Studies, cross-pillar testing, weekly and ad hoc reporting, and post-campaign wrap decks in Google Slides.
               </p>
-              <div class="case-metrics">
-                <span class="metric-chip">$2M Avg. Budgets</span>
-                <span class="metric-chip">8 Platforms</span>
-                <span class="metric-chip">50+ Formats</span>
-              </div>
-              <div class="case-action">
-                <span>Inspect Case Study</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </div>
+              <p class="work-metrics">$2M avg. budgets &middot; 40+ releases &middot; 6+ beta partners</p>
+            </div>
+            <div class="work-right work-right-thumb">
+              <img
+                src="assets/publicis_ads.jpg"
+                alt="Collage of live Hulu and Disney+ paid social ad formats across Snapchat, TikTok, Reddit, and social feeds"
+                width="1200"
+                height="1200"
+                class="work-thumb work-thumb-publicis"
+                loading="lazy"
+              >
+              <span class="row-cta">Read <span class="arrow" aria-hidden="true">&rarr;</span></span>
             </div>
           </article>
 
-          <!-- CARD 02: LOS ANGELES CHARGERS (NFL) -->
+          <!-- 02 LA CHARGERS -->
           <article
-            class="case-card"
+            class="work-row"
             data-case="chargers"
             tabindex="0"
             role="button"
-            aria-label="Open Case Study 02: Los Angeles Chargers — 45,000+ STM Gifting Pitch and Experiential Events"
+            aria-label="Open Case Study 02: 45,000+ Season Ticket Member Gifting &amp; Events with the Los Angeles Chargers"
           >
-            <div class="case-media">
+            <span class="work-idx" aria-hidden="true">02</span>
+            <div class="work-main">
+              <div class="work-org">Los Angeles Chargers (NFL) &middot; Membership Associate</div>
+              <h3 class="work-title">45,000+ Season Ticket Member Gifting &amp; Events</h3>
+              <p class="work-summary">
+                Benchmarked NFL gifting programs, pitched and delivered the annual Season Ticket Member gift rollout, and ran 5 exclusive STM events alongside 50+ daily Salesforce CRM touchpoints.
+              </p>
+              <p class="work-metrics">45,000+ rollout &middot; 90% 2024 renewal &middot; 5 STM events</p>
+            </div>
+            <div class="work-right work-right-thumb">
               <img
                 src="assets/chargers_sofi_solo.webp"
-                alt="Cruzzanna Hernandez in powder-blue Los Angeles Chargers blazer overlooking the SoFi Stadium NFL field"
+                alt="Cruzzanna Hernandez in a Los Angeles Chargers blazer overlooking SoFi Stadium"
                 width="750"
                 height="1000"
-                class="case-img case-img-chargers"
+                class="work-thumb work-thumb-chargers"
+                loading="lazy"
               >
-              <span class="case-index">02</span>
-            </div>
-            <div class="case-body">
-              <div class="case-meta">
-                <span class="case-org">Los Angeles Chargers (NFL)</span>
-                <span class="case-tag">Gifting &amp; Events</span>
-              </div>
-              <h3 class="case-title">45,000+ STM Gifting Pitch &amp; Experiential Events</h3>
-              <p class="case-summary">
-                Benchmarked NFL gifting programs, pitched and orchestrated the annual Season Ticket Member gift rollout, and executed 5 exclusive STM events contributing to a 90% 2024 renewal rate.
-              </p>
-              <div class="case-metrics">
-                <span class="metric-chip">45,000+ Members</span>
-                <span class="metric-chip">90% 2024 Renewal</span>
-                <span class="metric-chip">50+ Daily CRM</span>
-              </div>
-              <div class="case-action">
-                <span>Inspect Case Study</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </div>
+              <span class="row-cta">Read <span class="arrow" aria-hidden="true">&rarr;</span></span>
             </div>
           </article>
 
-          <!-- CARD 03: LOS ANGELES CLIPPERS (NBA) -->
+          <!-- 03 LA CLIPPERS -->
           <article
-            class="case-card"
+            class="work-row"
             data-case="clippers"
             tabindex="0"
             role="button"
-            aria-label="Open Case Study 03: Los Angeles Clippers — 540+ Live In-Arena Brand and Sponsor Activations"
+            aria-label="Open Case Study 03: 540+ Live In-Arena Sponsor Activations with the Los Angeles Clippers"
           >
-            <div class="case-media">
+            <span class="work-idx" aria-hidden="true">03</span>
+            <div class="work-main">
+              <div class="work-org">Los Angeles Clippers (NBA) &middot; Brand Activations Coordinator</div>
+              <h3 class="work-title">540+ Live In-Arena Sponsor Activations</h3>
+              <p class="work-summary">
+                Directed pregame, timeout, and halftime sponsor promotions across 42 NBA home games on headset with celebrity talent, corporate partnerships, and broadcast production crews.
+              </p>
+              <p class="work-metrics">540+ activations &middot; 42 home games &middot; 13 per night</p>
+            </div>
+            <div class="work-right work-right-thumb">
               <img
                 src="assets/clippers_court_solo.webp"
-                alt="Cruzzanna Hernandez standing center-court on the Los Angeles Clippers NBA floor wearing a live production headset"
+                alt="Cruzzanna Hernandez center-court on the Los Angeles Clippers floor wearing a headset"
                 width="1000"
                 height="667"
-                class="case-img case-img-clippers"
+                class="work-thumb work-thumb-clippers"
+                loading="lazy"
               >
-              <span class="case-index">03</span>
-            </div>
-            <div class="case-body">
-              <div class="case-meta">
-                <span class="case-org">Los Angeles Clippers (NBA)</span>
-                <span class="case-tag">Live Activations</span>
-              </div>
-              <h3 class="case-title">540+ Live In-Arena Brand &amp; Sponsor Activations</h3>
-              <p class="case-summary">
-                Directed live pregame, timeout, and halftime brand activations across 42 NBA home games — executing 13 sponsor promotions per game alongside talent, partnerships, and arena production teams.
-              </p>
-              <div class="case-metrics">
-                <span class="metric-chip">540+ Activations/Season</span>
-                <span class="metric-chip">42 NBA Games</span>
-                <span class="metric-chip">13 Promos/Game</span>
-              </div>
-              <div class="case-action">
-                <span>Inspect Case Study</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </div>
+              <span class="row-cta">Read <span class="arrow" aria-hidden="true">&rarr;</span></span>
             </div>
           </article>
 
-          <!-- CARD 04: INDEPENDENT AI BUILDER PROJECT -->
+          <!-- 04 MULTI-AGENT CAREER OS -->
           <article
-            class="case-card"
+            class="work-row"
             data-case="ai-ops"
             tabindex="0"
             role="button"
-            aria-label="Open Case Study 04: Independent AI Builder Project — Multi-Agent Career Operations System"
+            aria-label="Open Case Study 04: Multi-Agent Career Operations System, Independent Personal Project"
           >
-            <div class="case-media case-media-graphic">
-              <div class="graphic-ai" aria-hidden="true">
-                <div class="gai-top">
-                  <span class="gai-badge">INDEPENDENT PERSONAL PROJECT</span>
-                  <span class="gai-meta">4-AGENT WORKFLOW</span>
-                </div>
-                <div class="gai-hub">
-                  <div class="gai-hub-node">
-                    <span class="gai-node-dot"></span>
-                    <strong>Chief of Staff</strong>
-                    <span>Strategy &middot; 10-Pt Rubric &middot; Approvals</span>
-                  </div>
-                </div>
-                <div class="gai-connector" aria-hidden="true">
-                  <svg viewBox="0 0 360 24" preserveAspectRatio="none">
-                    <path d="M180 0 V12 M60 12 H300 M60 12 V24 M180 12 V24 M300 12 V24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
-                  </svg>
-                </div>
-                <div class="gai-spokes">
-                  <div class="gai-spoke">
-                    <strong>Resume Tailoring</strong>
-                    <span>3-Gate QA &amp; PDF</span>
-                  </div>
-                  <div class="gai-spoke">
-                    <strong>Browser Sourcing</strong>
-                    <span>Watchlist &amp; Apply</span>
-                  </div>
-                  <div class="gai-spoke">
-                    <strong>Tracker &amp; Gmail</strong>
-                    <span>4 PM Sync &amp; UI</span>
-                  </div>
-                </div>
-                <div class="gai-stack">
-                  <span>ChatGPT</span>
-                  <span>Gemini</span>
-                  <span>Claude</span>
-                  <span>T3 Code</span>
-                </div>
-              </div>
-              <span class="case-index">04</span>
-            </div>
-            <div class="case-body">
-              <div class="case-meta">
-                <span class="case-org">Independent Personal Project</span>
-                <span class="case-tag case-tag-accent">AI Workflow Builder</span>
-              </div>
-              <h3 class="case-title">Multi-Agent Career Operations System</h3>
-              <p class="case-summary">
-                Architected a 4-agent personal operations workflow connecting Chief of Staff scoring, automated resume tailoring, daily browser sourcing, and a visual tracker with Gmail inbox monitoring.
+            <span class="work-idx" aria-hidden="true">04</span>
+            <div class="work-main">
+              <div class="work-org">Independent Personal Project &middot; AI Workflow Architecture</div>
+              <h3 class="work-title">Multi-Agent Career Operations System</h3>
+              <p class="work-summary">
+                Designed a 4-agent personal operations workflow connecting 10-point role scoring, tailored resume QA gates, daily career-site sourcing, and automated 4:00 PM PT Gmail tracking.
               </p>
-              <div class="case-metrics">
-                <span class="metric-chip">4 Coordinated Agents</span>
-                <span class="metric-chip">ChatGPT &middot; Gemini &middot; Claude</span>
-                <span class="metric-chip">T3 Code</span>
-              </div>
-              <div class="case-action">
-                <span>Inspect Architecture</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path>
-                </svg>
-              </div>
+              <p class="work-metrics">4 specialized agents &middot; 3 QA gates &middot; Personal AI stack</p>
+            </div>
+            <div class="work-right">
+              <span class="row-cta">Read <span class="arrow" aria-hidden="true">&rarr;</span></span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 3: HOW I WORK (PLAYBOOK & TOOLKIT) -->
-    <section class="section section-alt" id="playbook">
+    <!-- 03. FULL-WIDTH BORDERLESS APPLE WATCH HONEYCOMB -->
+    <section class="section tools-section" id="tools" aria-labelledby="tools-heading">
       <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">How I Work</div>
-          <h2 class="section-title">Playbook &amp; Toolkit</h2>
-          <p class="section-desc">
-            Hands-on fluency across 8 paid social ecosystems, performance data reporting, and the operational tools that keep complex launches moving cleanly.
+        <div class="section-bar tools-bar">
+          <div class="section-bar-left">
+            <span class="section-kicker">Tools &amp; Platforms</span>
+            <h2 class="section-heading" id="tools-heading">What I work in daily.</h2>
+          </div>
+        </div>
+
+        <div class="watch-stage" id="watch-stage" aria-label="Interactive platforms and tools honeycomb">
+          <div class="app-dock watch-cluster" id="app-dock" role="list" aria-label="Platforms and software tools">
+            <!-- 01 META -->
+            <button type="button" class="app-tile" role="listitem" data-app="meta" aria-label="Meta Ads Manager" title="Meta" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#0081FB"/>
+                <path d="M13.5 36.8c0-7.7 4.7-15.2 10-15.2 3.8 0 6.6 3.1 8.5 6.8 1.9-3.7 4.7-6.8 8.5-6.8 5.3 0 10 7.5 10 15.2 0 5.5-2.9 9.1-7.1 9.1-4.2 0-6.8-3.5-9.6-8.4l-1.8-3.2-1.8 3.2c-2.8 4.9-5.4 8.4-9.6 8.4-4.2 0-7.1-3.6-7.1-9.1Z" stroke="#FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <!-- 02 TIKTOK -->
+            <button type="button" class="app-tile" role="listitem" data-app="tiktok" aria-label="TikTok Ads Manager" title="TikTok" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#101216"/>
+                <path d="M38.2 15.5h-5.3v23.8a4.9 4.9 0 1 1-3.6-4.7v-5.4a10.2 10.2 0 1 0 8.9 10.1V27.6a13.6 13.6 0 0 0 8.2 2.8v-5.2a8.5 8.5 0 0 1-8.2-9.7Z" fill="#25F4EE" transform="translate(-1.8 -1.4)"/>
+                <path d="M38.2 15.5h-5.3v23.8a4.9 4.9 0 1 1-3.6-4.7v-5.4a10.2 10.2 0 1 0 8.9 10.1V27.6a13.6 13.6 0 0 0 8.2 2.8v-5.2a8.5 8.5 0 0 1-8.2-9.7Z" fill="#FE2C55" transform="translate(1.8 1.4)"/>
+                <path d="M38.2 15.5h-5.3v23.8a4.9 4.9 0 1 1-3.6-4.7v-5.4a10.2 10.2 0 1 0 8.9 10.1V27.6a13.6 13.6 0 0 0 8.2 2.8v-5.2a8.5 8.5 0 0 1-8.2-9.7Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 03 SNAPCHAT -->
+            <button type="button" class="app-tile" role="listitem" data-app="snapchat" aria-label="Snapchat Ads Manager" title="Snapchat" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#FFFC00"/>
+                <path d="M32 15.6c-6 0-10 4.2-10 10 0 1.9.2 3.9.2 4.9-.7.2-1.6.4-2.5.4-.9 0-1.6.5-1.6 1.4 0 1.2 1.4 1.9 2.8 2.3.2.2.4.5.2.9-.9 2.6-3 4.9-6 5.8-.7.2-1.1.7-1.1 1.4 0 .9 1.1 1.6 3.2 1.9.9.2 1.4.5 1.6 1.2.2.7.7 1.1 1.6 1.1 1.1 0 2.6-.5 4.2-.5 2.1 0 3.7 1.6 7.4 1.6s5.3-1.6 7.4-1.6c1.6 0 3.1.5 4.2.5.9 0 1.4-.4 1.6-1.1.2-.7.7-1 1.6-1.2 2.1-.3 3.2-1 3.2-1.9 0-.7-.4-1.2-1.1-1.4-3-.9-5.1-3.2-6-5.8-.2-.4 0-.7.2-.9 1.4-.4 2.8-1.1 2.8-2.3 0-.9-.7-1.4-1.6-1.4-.9 0-1.8-.2-2.5-.4 0-1 .2-3 .2-4.9 0-5.8-4-10-10-10Z" fill="#FFFFFF" stroke="#111214" stroke-width="2.9" stroke-linejoin="round"/>
+              </svg>
+            </button>
+
+            <!-- 04 PINTEREST -->
+            <button type="button" class="app-tile" role="listitem" data-app="pinterest" aria-label="Pinterest Ads Manager" title="Pinterest" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#E60023"/>
+                <path d="M32.8 14.5c-9.9 0-15.4 6.7-15.4 13.8 0 3.5 1.9 7.5 5 8.8.5.2.8 0 1-.5l.8-2.9c.1-.5 0-.8-.3-1.3-1-1.3-1.6-2.9-1.6-4.8 0-4.8 3.7-9.1 9.9-9.1 5.3 0 8.5 3.2 8.5 8 0 5.6-2.9 9.9-6.7 9.9-2.1 0-3.7-1.6-3.2-4 .5-2.7 1.9-5.3 1.9-7.2 0-1.6-.8-3.2-2.9-3.2-2.1 0-4 2.4-4 5.3 0 1.9.5 3.2.5 3.2l-2.7 11.4c-.5 2.7-.2 5.9 0 6.9.2.3.5.3.6 0 .3-.5 2.9-3.7 3.7-6.4l1.3-5.1c1.1 1.9 3.5 3.2 6.1 3.2 8 0 13.4-7.2 13.4-16.2 0-8-6.7-13.9-15.9-13.9Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 05 REDDIT -->
+            <button type="button" class="app-tile" role="listitem" data-app="reddit" aria-label="Reddit Ads Manager" title="Reddit" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#FF4500"/>
+                <circle cx="46.2" cy="19.5" r="3.4" fill="#FFFFFF"/>
+                <path d="M32 25.8l2.9-9.7 8.4 2.1" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="18.2" cy="33.4" r="3.9" fill="#FFFFFF"/>
+                <circle cx="45.8" cy="33.4" r="3.9" fill="#FFFFFF"/>
+                <ellipse cx="32" cy="36.6" rx="14.8" ry="10.9" fill="#FFFFFF"/>
+                <circle cx="26.7" cy="34.9" r="2.6" fill="#FF4500"/>
+                <circle cx="37.3" cy="34.9" r="2.6" fill="#FF4500"/>
+                <path d="M26.2 41.4c1.7 1.4 3.6 2.1 5.8 2.1s4.1-.7 5.8-2.1" stroke="#FF4500" stroke-width="2.7" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <!-- 06 X -->
+            <button type="button" class="app-tile" role="listitem" data-app="x" aria-label="X Ads Manager" title="X" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#181715"/>
+                <path d="M35.7 29.1 48.2 15h-3.2L34.3 27.3 25.7 15H15l13.1 18.8L15 49h3.2l11.3-13 9.1 13h10.7L35.7 29.1Zm-4.2 4.8-1.4-2L19.5 17.5h4.7l9.2 13 1.4 2 11.7 16.5h-4.7l-10.3-15.1Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 07 LINKEDIN -->
+            <button type="button" class="app-tile" role="listitem" data-app="linkedin" aria-label="LinkedIn Ads Manager" title="LinkedIn" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#0A66C2"/>
+                <circle cx="21.4" cy="21.5" r="3.6" fill="#FFFFFF"/>
+                <rect x="18.2" y="27.8" width="6.4" height="18.6" rx="1" fill="#FFFFFF"/>
+                <path d="M28.8 27.8h6.1v2.6c1.1-1.7 3.1-3.1 6-3.1 5 0 7.3 3.1 7.3 8.4v10.7h-6.4V37c0-2.4-.9-4-3.1-4-2 0-3.2 1.3-3.2 3.8v9.6h-6.7V27.8Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 08 DISCORD -->
+            <button type="button" class="app-tile" role="listitem" data-app="discord" aria-label="Discord" title="Discord" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#5865F2"/>
+                <path d="M44.6 21.3a28.8 28.8 0 0 0-7.2-2.2c-.3.5-.7 1.3-.9 1.9a26.6 26.6 0 0 0-9 0c-.2-.6-.6-1.4-.9-1.9a28.6 28.6 0 0 0-7.2 2.2C15 28.1 13.8 34.7 14.3 41.2a29.2 29.2 0 0 0 8.8 4.4c.7-1 1.3-2 1.9-3.1-1-.4-2-.8-2.9-1.4.2-.2.5-.3.7-.5 5.6 2.6 11.8 2.6 17.4 0 .2.2.5.3.7.5-.9.6-1.9 1-2.9 1.4.6 1.1 1.2 2.1 1.9 3.1a29 29 0 0 0 8.8-4.4c.7-7.5-1.2-14.1-4.1-19.9Zm-18.3 16c-1.7 0-3.1-1.6-3.1-3.5s1.4-3.5 3.1-3.5 3.1 1.6 3.1 3.5-1.4 3.5-3.1 3.5Zm11.4 0c-1.7 0-3.1-1.6-3.1-3.5s1.4-3.5 3.1-3.5 3.1 1.6 3.1 3.5-1.4 3.5-3.1 3.5Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 09 AIRTABLE -->
+            <button type="button" class="app-tile" role="listitem" data-app="airtable" aria-label="Airtable" title="Airtable" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#1D232E"/>
+                <path d="M30.5 16.5 14.8 23c-1.1.4-1.1 1.9 0 2.3l15.7 6.5c.9.4 2.1.4 3 0l15.7-6.5c1.1-.4 1.1-1.9 0-2.3l-15.7-6.5c-.9-.4-2.1-.4-3 0Z" fill="#FCB400"/>
+                <path d="M33.6 34.4v13.2c0 1.1 1.1 1.8 2.1 1.4l14.7-5.8c.7-.3 1.1-.9 1.1-1.6V28.4c0-1.1-1.1-1.8-2.1-1.4l-14.7 5.8c-.7.3-1.1.9-1.1 1.6Z" fill="#18BFFF"/>
+                <path d="M30.4 35.1 14.5 27.4c-1-.5-2.1.2-2.1 1.3v12.8c0 .7.4 1.3 1.1 1.6l14.2 6.8c1.1.5 2.7-.3 2.7-1.5V35.1Z" fill="#F82B60"/>
+              </svg>
+            </button>
+
+            <!-- 10 SALESFORCE -->
+            <button type="button" class="app-tile" role="listitem" data-app="salesforce" aria-label="Salesforce" title="Salesforce" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#00A1E0"/>
+                <path d="M27.3 21.8c2-2.2 4.9-3.6 8.1-3.6 4.8 0 8.9 3 10.4 7.3.9-.2 1.9-.3 2.9-.3 4.5 0 8.2 3.7 8.2 8.3s-3.7 8.3-8.2 8.3c-.7 0-1.4-.1-2-.2-1.5 2.6-4.3 4.3-7.6 4.3-2.2 0-4.2-.8-5.7-2.2-1.5 1.7-3.7 2.7-6.1 2.7-4.1 0-7.6-2.9-8.3-6.8-.6.1-1.2.2-1.9.2-4.6 0-8.3-3.7-8.3-8.3 0-4.1 2.9-7.4 6.8-8.1 1.3-3.2 4.5-5.4 8.2-5.4 2.1 0 4 .7 5.5 2Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 11 MICROSOFT EXCEL -->
+            <button type="button" class="app-tile" role="listitem" data-app="excel" aria-label="Microsoft Excel" title="Microsoft Excel" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#185C37"/>
+                <rect x="26" y="14" width="23" height="36" rx="3.5" fill="#107C41"/>
+                <path d="M36 14h9.5c1.9 0 3.5 1.6 3.5 3.5V25H36V14Z" fill="#33C481"/>
+                <rect x="36" y="25" width="13" height="12" fill="#21A366"/>
+                <rect x="14" y="21" width="22" height="22" rx="4" fill="#0F5132"/>
+                <path d="M19.8 26.2 25 32l-5.2 5.8h3.7l3.4-4 3.4 4H34L28.8 32 34 26.2h-3.7l-3.4 3.9-3.4-3.9h-3.7Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 12 GOOGLE SHEETS -->
+            <button type="button" class="app-tile" role="listitem" data-app="sheets" aria-label="Google Sheets" title="Google Sheets" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#0F9D58"/>
+                <rect x="17" y="19" width="30" height="26" rx="3.2" stroke="#FFFFFF" stroke-width="3.6"/>
+                <path d="M17 28h30M17 36.5h30M29.5 19v26" stroke="#FFFFFF" stroke-width="3.2"/>
+              </svg>
+            </button>
+
+            <!-- 13 GOOGLE SLIDES -->
+            <button type="button" class="app-tile" role="listitem" data-app="slides" aria-label="Google Slides" title="Google Slides" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#F4B400"/>
+                <rect x="16.5" y="19.5" width="31" height="25" rx="3.5" fill="#FFFFFF"/>
+                <rect x="21" y="24" width="22" height="16" rx="1.5" fill="#F4B400"/>
+              </svg>
+            </button>
+
+            <!-- 14 GOOGLE DOCS -->
+            <button type="button" class="app-tile" role="listitem" data-app="docs" aria-label="Google Docs" title="Google Docs" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#4285F4"/>
+                <path d="M19.5 22.5h25M19.5 30h25M19.5 37.5h25M19.5 45h16" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </button>
+
+            <!-- 15 CHATGPT -->
+            <button type="button" class="app-tile" role="listitem" data-app="chatgpt" aria-label="ChatGPT" title="ChatGPT" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#10A37F"/>
+                <g stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M28.1 24.9v-7.2a7.7 7.7 0 0 1 14.3-3.9l-10.9 6.3"/>
+                  <path d="M38.2 26.4l6.2-3.6a7.7 7.7 0 0 1 3.9 14.3l-10.9-6.3"/>
+                  <path d="M38.2 35.8l6.2 3.6a7.7 7.7 0 0 1-10.5 10.5V37.3"/>
+                  <path d="M35.9 39.1v7.2a7.7 7.7 0 0 1-14.3 3.9l10.9-6.3"/>
+                  <path d="M25.8 37.6l-6.2 3.6a7.7 7.7 0 0 1-3.9-14.3l10.9 6.3"/>
+                  <path d="M25.8 28.2l-6.2-3.6a7.7 7.7 0 0 1 10.5-10.5v12.6"/>
+                </g>
+              </svg>
+            </button>
+
+            <!-- 16 T3 CODE -->
+            <button type="button" class="app-tile" role="listitem" data-app="t3" aria-label="T3 Code" title="T3 Code" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#1C2028"/>
+                <path d="M18.5 24.5 27.5 32l-9 7.5" stroke="#64ADC0" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M32.5 39.5h13.5" stroke="#FFFFFF" stroke-width="4.4" stroke-linecap="round"/>
+                <circle cx="44" cy="22.5" r="2.8" fill="#64ADC0"/>
+              </svg>
+            </button>
+
+            <!-- 17 CLAUDE -->
+            <button type="button" class="app-tile" role="listitem" data-app="claude" aria-label="Claude" title="Claude" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#D97757"/>
+                <g stroke="#FFFFFF" stroke-width="3.6" stroke-linecap="round">
+                  <path d="M32 13v13M32 38v13M13 32h13M38 32h13"/>
+                  <path d="M18.6 18.6l9.2 9.2M36.2 36.2l9.2 9.2M45.4 18.6l-9.2 9.2M27.8 36.2l-9.2 9.2"/>
+                  <path d="M24.6 14.8l4.4 11.1M35 38.1l4.4 11.1M49.2 24.6l-11.1 4.4M25.9 35l-11.1 4.4" stroke-width="2.9"/>
+                </g>
+              </svg>
+            </button>
+
+            <!-- 18 GEMINI -->
+            <button type="button" class="app-tile" role="listitem" data-app="gemini" aria-label="Gemini" title="Gemini" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#1E5EC8"/>
+                <path d="M32 12.5c2 11.2 8.3 17.5 19.5 19.5-11.2 2-17.5 8.3-19.5 19.5-2-11.2-8.3-17.5-19.5-19.5 11.2-2 17.5-8.3 19.5-19.5Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+
+            <!-- 19 GITHUB -->
+            <button type="button" class="app-tile" role="listitem" data-app="github" aria-label="GitHub" title="GitHub" aria-pressed="false">
+              <svg class="app-icon" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="32" fill="#24292F"/>
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M32 13.5c-10.2 0-18.5 8.3-18.5 18.5 0 8.2 5.3 15.1 12.6 17.6.9.2 1.3-.4 1.3-.9v-3.1c-5.1 1.1-6.2-2.2-6.2-2.2-.8-2.1-2-2.7-2-2.7-1.7-1.1.1-1.1.1-1.1 1.8.1 2.8 1.9 2.8 1.9 1.6 2.8 4.3 2 5.3 1.5.2-1.2.6-2 1.2-2.5-4.1-.5-8.4-2.1-8.4-9.1 0-2 .7-3.7 1.9-5-.2-.5-.8-2.3.2-4.9 0 0 1.6-.5 5.1 1.9 1.5-.4 3.1-.6 4.7-.6 1.6 0 3.2.2 4.7.6 3.5-2.4 5.1-1.9 5.1-1.9 1 2.6.4 4.4.2 4.9 1.2 1.3 1.9 3 1.9 5 0 7.1-4.3 8.6-8.4 9.1.7.6 1.3 1.7 1.3 3.4v5.1c0 .5.3 1.1 1.3.9 7.3-2.5 12.6-9.4 12.6-17.6 0-10.2-8.3-18.5-18.5-18.5Z" fill="#FFFFFF"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- QUIET 1-LINE READOUT BAR -->
+        <div class="detail-strip" id="skill-detail-strip" aria-live="polite">
+          <span class="detail-tag" id="skill-detail-tag">Core KPIs</span>
+          <p class="detail-copy" id="skill-detail-copy">
+            CTR, CPC, VCR, CPVC, ThruPlay, Impressions, ER, VVR, Brand Lift Studies &amp; cross-pillar testing.
           </p>
-        </div>
-
-        <div class="pillars-grid">
-          <div class="pillar-card">
-            <div class="pillar-head">
-              <span class="pillar-num">01</span>
-              <h3 class="pillar-title">8 Paid Social Platforms</h3>
-            </div>
-            <p class="pillar-desc">
-              Full-funnel campaign planning, budget allocation, audience strategy, 50+ format ad trafficking &amp; QA, beta ad product evaluation, and full-delivery pacing.
-            </p>
-            <div class="pill-list">
-              <span class="pill">Meta</span>
-              <span class="pill">TikTok</span>
-              <span class="pill">Snapchat</span>
-              <span class="pill">Pinterest</span>
-              <span class="pill">Reddit</span>
-              <span class="pill">X</span>
-              <span class="pill">LinkedIn</span>
-              <span class="pill">Discord</span>
-            </div>
-          </div>
-
-          <div class="pillar-card">
-            <div class="pillar-head">
-              <span class="pillar-num">02</span>
-              <h3 class="pillar-title">Metrics &amp; Measurement</h3>
-            </div>
-            <p class="pillar-desc">
-              Pulling platform performance data to build weekly, ad hoc, and post-campaign wrap reports in Google Slides, plus coordinating lift and testing frameworks.
-            </p>
-            <div class="pill-list">
-              <span class="pill">CTR</span>
-              <span class="pill">CPC</span>
-              <span class="pill">VCR</span>
-              <span class="pill">CPVC</span>
-              <span class="pill">ThruPlay</span>
-              <span class="pill">Impressions</span>
-              <span class="pill">ER</span>
-              <span class="pill">VVR</span>
-              <span class="pill pill-accent">Brand Lift Studies</span>
-              <span class="pill pill-accent">Cross-Pillar Testing</span>
-            </div>
-          </div>
-
-          <div class="pillar-card">
-            <div class="pillar-head">
-              <span class="pillar-num">03</span>
-              <h3 class="pillar-title">Workflow &amp; AI Stack</h3>
-            </div>
-            <p class="pillar-desc">
-              Campaign coordination, CRM operations, and data reporting tools — alongside hands-on AI workflow building for independent personal projects.
-            </p>
-            <div class="pill-list">
-              <span class="pill">Airtable</span>
-              <span class="pill">Salesforce CRM</span>
-              <span class="pill">Microsoft Excel</span>
-              <span class="pill">Google Workspace</span>
-              <span class="pill pill-accent">ChatGPT</span>
-              <span class="pill pill-accent">Gemini</span>
-              <span class="pill pill-accent">Claude</span>
-              <span class="pill pill-accent">T3 Code</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="rhythm-strip" aria-label="Campaign launch operating rhythm">
-          <div class="rhythm-step">
-            <span class="rhythm-idx">Step 01</span>
-            <h4>Brief &amp; Channel Mix</h4>
-            <p>Translate client briefs into platform budgets, format selections, and audience strategy.</p>
-          </div>
-          <div class="rhythm-step">
-            <span class="rhythm-idx">Step 02</span>
-            <h4>Traffic, QA &amp; Beta Launch</h4>
-            <p>Build and QA 50+ ad formats, align partner approvals, and pilot beta ad products.</p>
-          </div>
-          <div class="rhythm-step">
-            <span class="rhythm-idx">Step 03</span>
-            <h4>Pace &amp; Optimize</h4>
-            <p>Track live delivery daily and shift spend across audiences and placements mid-flight.</p>
-          </div>
-          <div class="rhythm-step">
-            <span class="rhythm-idx">Step 04</span>
-            <h4>Measure &amp; Wrap</h4>
-            <p>Deliver weekly, ad hoc, and post-campaign wrap reports in Google Slides to guide next launches.</p>
-          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4A: EXPERIENCE TIMELINE -->
-    <section class="section" id="experience">
+    <!-- 04. SIMPLIFIED INTERACTIVE EXPERIENCE & EDUCATION -->
+    <section class="section" id="experience" aria-labelledby="exp-heading">
       <div class="container">
-        <div class="section-header">
-          <div class="section-eyebrow">Experience &amp; Education</div>
-          <h2 class="section-title">Career Timeline</h2>
-          <p class="section-desc">
-            Every title, date, and scope detail mirrors my resumes across agency paid social, professional sports, and university athletics.
-          </p>
-        </div>
-
-        <div class="timeline">
-          <div class="timeline-item timeline-current">
-            <div class="timeline-date">
-              <span class="date-range">June 2025 – Present</span>
-              <span class="date-loc">Burbank, CA</span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-head">
-                <h3 class="timeline-org">Publicis Media</h3>
-                <span class="timeline-pill">Current Role</span>
-              </div>
-              <div class="timeline-role">Campaign Manager | Client: Hulu &amp; Disney+</div>
-              <ul class="timeline-bullets">
-                <li>Manage full-funnel paid social strategy and execution across 8 platforms for evergreen Subscriber Acquisition and 40+ Brand and Originals releases plus Disney+ live sports tentpoles.</li>
-                <li>Oversee $2M average campaign budgets, 50+ format ad trafficking and QA, beta ad product launches across 6+ platform partners, Brand Lift Studies, cross-pillar testing, and weekly / post-campaign wrap reporting in Google Slides.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">
-              <span class="date-range">Oct 2023 – June 2025</span>
-              <span class="date-loc">Los Angeles, CA</span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-head">
-                <h3 class="timeline-org">Los Angeles Chargers (NFL)</h3>
-              </div>
-              <div class="timeline-role">Membership Associate</div>
-              <ul class="timeline-bullets">
-                <li>Coordinated outreach, logistics, and on-site execution for 5 exclusive Season Ticket Member (STM) events contributing to a 90% 2024 renewal rate.</li>
-                <li>Partnered with product and merchandising teams to benchmark NFL gifting, pitch the annual STM gift, orchestrate rollout logistics for 45,000+ members, and manage 50+ daily Salesforce CRM touchpoints.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">
-              <span class="date-range">Aug 2023 – May 2025</span>
-              <span class="date-loc">Los Angeles, CA</span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-head">
-                <h3 class="timeline-org">Los Angeles Clippers (NBA)</h3>
-              </div>
-              <div class="timeline-role">Brand Activations Coordinator</div>
-              <ul class="timeline-bullets">
-                <li>Directed live pregame, timeout, and halftime brand activations across 42 NBA home games, executing 13 promotions per game (540+ live sponsor activations per season).</li>
-                <li>Coordinated celebrity and talent integrations with corporate partnerships, arena operations, and production crews under live broadcast deadlines.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-date">
-              <span class="date-range">Jan 2022 – May 2023</span>
-              <span class="date-loc">Long Beach, CA</span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-head">
-                <h3 class="timeline-org">CSULB Athletics Department</h3>
-              </div>
-              <div class="timeline-role">Communications Associate</div>
-              <ul class="timeline-bullets">
-                <li>Authored social-first campaign copy and real-time digital content across social channels while coordinating press box operations, media interviews, and rapid asset delivery alongside photographers, athletic trainers, and SIDs.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- EDUCATION (NO GRADUATION YEAR) -->
-          <div class="timeline-item timeline-edu">
-            <div class="timeline-date">
-              <span class="date-range">Education</span>
-              <span class="date-loc">Long Beach, CA</span>
-            </div>
-            <div class="timeline-content">
-              <div class="timeline-head">
-                <h3 class="timeline-org">California State University, Long Beach</h3>
-              </div>
-              <div class="timeline-role">B.A. in Liberal Arts, Communication Studies | Minor in Public Relations</div>
-            </div>
+        <div class="section-bar">
+          <div class="section-bar-left">
+            <span class="section-kicker">Experience &amp; Education</span>
+            <h2 class="section-heading" id="exp-heading">Where I&rsquo;ve worked.</h2>
           </div>
         </div>
+
+        <ol class="exp-list">
+          <li>
+            <button type="button" class="exp-item exp-clickable" data-case="publicis" aria-label="Open Publicis Media Hulu &amp; Disney+ case study">
+              <span class="exp-dates">June 2025 – Present</span>
+              <span class="exp-primary">
+                <strong class="exp-org">Publicis Media</strong>
+                <span class="exp-role">Campaign Manager | Client: Hulu &amp; Disney+</span>
+              </span>
+              <span class="exp-right">
+                <span class="exp-loc">Burbank, CA</span>
+                <span class="exp-open" aria-hidden="true">Case study &#8599;</span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button type="button" class="exp-item exp-clickable" data-case="chargers" aria-label="Open LA Chargers case study">
+              <span class="exp-dates">Oct 2023 – June 2025</span>
+              <span class="exp-primary">
+                <strong class="exp-org">Los Angeles Chargers (NFL)</strong>
+                <span class="exp-role">Membership Associate</span>
+              </span>
+              <span class="exp-right">
+                <span class="exp-loc">Los Angeles &middot; NFL days</span>
+                <span class="exp-open" aria-hidden="true">Case study &#8599;</span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <button type="button" class="exp-item exp-clickable" data-case="clippers" aria-label="Open LA Clippers case study">
+              <span class="exp-dates">Aug 2023 – May 2025</span>
+              <span class="exp-primary">
+                <strong class="exp-org">Los Angeles Clippers (NBA)</strong>
+                <span class="exp-role">Brand Activations Coordinator</span>
+              </span>
+              <span class="exp-right">
+                <span class="exp-loc">Los Angeles &middot; Parallel NBA nights</span>
+                <span class="exp-open" aria-hidden="true">Case study &#8599;</span>
+              </span>
+            </button>
+          </li>
+
+          <li>
+            <div class="exp-item">
+              <span class="exp-dates">Jan 2022 – May 2023</span>
+              <span class="exp-primary">
+                <strong class="exp-org">CSULB Athletics Department</strong>
+                <span class="exp-role">Communications Associate</span>
+              </span>
+              <span class="exp-right">
+                <span class="exp-loc">Long Beach, CA</span>
+              </span>
+            </div>
+          </li>
+
+          <li class="exp-row-edu">
+            <div class="exp-item">
+              <span class="exp-dates">Education</span>
+              <span class="exp-primary">
+                <strong class="exp-org">California State University, Long Beach</strong>
+                <span class="exp-role">B.A. Communication Studies, Minor in Public Relations</span>
+              </span>
+              <span class="exp-right">
+                <span class="exp-loc">Long Beach, CA</span>
+              </span>
+            </div>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <!-- SECTION 4B: ABOUT & LEADERSHIP SPOTLIGHT -->
-    <section class="section section-alt" id="about">
+    <!-- 05. ABOUT, OFF THE CLOCK & INTERACTIVE BOOGIE -->
+    <section class="section" id="about" aria-labelledby="about-heading">
       <div class="container">
+        <div class="section-bar about-bar">
+          <div class="section-bar-left">
+            <div class="about-kicker-row">
+              <span class="section-kicker">About</span>
+              <span class="night-whisper" aria-hidden="true">Coachella Valley roots &middot; LA after hours</span>
+            </div>
+            <h2 class="section-heading" id="about-heading">Coachella Valley to CSULB leadership, pro sports, and streaming paid social.</h2>
+          </div>
+        </div>
+
         <div class="about-grid">
-          <div class="about-media">
-            <figure class="about-figure">
-              <img
-                src="assets/hsba_leadership.webp"
-                alt="Cruzzanna Hernandez front and center leading the CSULB Hispanic Student Business Association Executive Board at the Walter Pyramid"
-                width="1000"
-                height="667"
-                class="about-img"
-              >
-              <figcaption class="about-caption">
-                Front and center leading the <strong>Hispanic Student Business Association (HSBA)</strong> Executive Board at the CSULB Walter Pyramid.
-              </figcaption>
-            </figure>
-          </div>
-
           <div class="about-copy">
-            <div class="section-eyebrow">About &amp; Leadership</div>
-            <h2 class="section-title about-title">Built on community leadership, live-sports grit, and deliberate growth.</h2>
-
             <p>
-              My path into marketing started with building community at California State University, Long Beach. Inside the <strong>Hispanic Student Business Association (HSBA)</strong>, I grew from a general member to <strong>PR Assistant</strong>, <strong>Membership Director</strong>, <strong>Internal Affairs Director</strong>, and ultimately <strong>President</strong> — while also serving as <strong>Communications Manager for the CSULB Communications Department</strong>.
+              Born and raised in the Coachella Valley, I built my foundation in marketing through student leadership at California State University, Long Beach. Inside the Hispanic Student Business Association (HSBA), I rose from general member to PR Assistant, Membership Director, Internal Affairs Director, and President while also serving as CSULB Communications Department Manager.
             </p>
-
             <p>
-              Right out of school, I built my foundation across two Los Angeles pro sports organizations at once—working <strong>days with the Los Angeles Chargers (NFL)</strong> on Season Ticket Member events and a 45,000+ member gifting rollout, and <strong>game nights center-court with the Los Angeles Clippers (NBA)</strong> running live in-arena sponsor activations. Delivering for both teams over nearly two full seasons taught me how to stay calm under broadcast pressure and execute cleanly across cross-functional teams.
+              Right after college, I ran two Los Angeles pro sports calendars at once: days with the Los Angeles Chargers on Season Ticket Member events and a 45,000+ member gifting rollout, and game nights on headset center-court with the Los Angeles Clippers. Moving to Publicis Media to run paid social for Hulu &amp; Disney+ paired that live-event discipline with full-funnel digital media execution, beta ad product testing, and independent AI workflow building.
             </p>
-
-            <p>
-              From there, I made an intentional pivot away from client-service tracks into agency-side digital media at <strong>Publicis Media</strong> — owning full-funnel paid social campaigns for <strong>Hulu &amp; Disney+</strong>. Today, I bring together multi-platform media rigor, live brand instincts, and hands-on workflow building to help consumer, streaming, tech, and sports brands launch campaigns that stick.
-            </p>
-
-            <div class="leadership-chips" aria-label="Campus leadership roles">
-              <span class="chip">HSBA President</span>
-              <span class="chip">Internal Affairs Director</span>
-              <span class="chip">Membership Director</span>
-              <span class="chip">PR Assistant</span>
-              <span class="chip">CSULB Comms Dept. Manager</span>
-            </div>
           </div>
+
+          <figure class="about-frame">
+            <img
+              src="assets/hsba_leadership.webp"
+              alt="Cruzzanna Hernandez front and center leading the CSULB Hispanic Student Business Association Executive Board on the steps of the Walter Pyramid"
+              width="1000"
+              height="667"
+              class="about-img"
+              loading="lazy"
+            >
+            <figcaption class="about-caption">HSBA Executive Board at the CSULB Walter Pyramid.</figcaption>
+          </figure>
         </div>
-      </div>
-    </section>
 
-    <!-- SECTION 5: CONTACT FOOTER -->
-    <section class="section contact-section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <div class="contact-layout">
-            <div class="contact-intro">
-              <div class="section-eyebrow">Get in Touch</div>
-              <h2 class="section-title">Ready to drive your next campaign or launch.</h2>
-              <p class="section-desc">
-                Based in Los Angeles, CA — open to Campaign Management, Integrated Marketing, and Go-To-Market roles across LA/OC, US Remote, and select Bay Area teams.
-              </p>
+        <!-- COMPACT OFF THE CLOCK + INTERACTIVE BOOGIE STENCIL / PHOTO CARD -->
+        <div class="off-clock-wrap">
+          <dl class="off-clock-grid" aria-label="Off the clock">
+            <div class="off-clock-item">
+              <dt>Roots</dt>
+              <dd>Coachella Valley native</dd>
             </div>
+            <div class="off-clock-item">
+              <dt>Coffee</dt>
+              <dd>Biscoff or butterscotch latte (open to LA recs)</dd>
+            </div>
+            <div class="off-clock-item">
+              <dt>Watching</dt>
+              <dd>Full MCU rewatch for <em>Avengers: Doomsday</em></dd>
+            </div>
+          </dl>
 
-            <div class="contact-actions-panel">
-              <a href="mailto:cruzzannamh@gmail.com" class="btn btn-primary btn-lg contact-email-btn">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-                </svg>
-                <span>cruzzannamh@gmail.com</span>
-              </a>
-              <div class="contact-actions-row">
-                <button type="button" class="btn btn-secondary btn-lg" id="copy-email-btn" data-email="cruzzannamh@gmail.com">
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
-                    <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
-                  </svg>
-                  <span id="copy-email-label">Copy Email</span>
-                </button>
-                <a
-                  href="https://www.linkedin.com/in/cruzzannahernandez/"
-                  class="btn btn-secondary btn-lg"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
-                  </svg>
-                  <span>LinkedIn</span>
-                </a>
-              </div>
-            </div>
-          </div>
+          <button
+            type="button"
+            class="boogie-card"
+            id="boogie-card"
+            aria-label="Say hi to Boogie, Cruzzanna's dog. Click to toggle sketch and photo."
+            aria-pressed="false"
+          >
+            <span class="boogie-avatar" aria-hidden="true">
+              <!-- TRUE-TO-PHOTO DRAFTING-INK SKETCH OF BOOGIE (Day Mode default) -->
+              <img
+                src="assets/boogie_sketch.jpg"
+                alt="Hand-drawn drafting-ink sketch of Boogie"
+                width="600"
+                height="600"
+                class="boogie-stencil"
+                loading="lazy"
+              >
+              <!-- REAL PHOTO OF BOOGIE (Night Mode default or on click) -->
+              <img
+                src="assets/boogie.jpg"
+                alt="Boogie smiling happily with his tongue out"
+                width="600"
+                height="600"
+                class="boogie-photo"
+                loading="lazy"
+              >
+            </span>
+
+            <span class="boogie-meta">
+              <span class="boogie-kicker">Off the Clock</span>
+              <span class="boogie-name" id="boogie-note">Boogie &middot; Chief Morale Officer</span>
+            </span>
+          </button>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <!-- MINIMAL 1-ROW FOOTER WITH MINI BOOGIE MASCOT -->
+  <footer class="site-footer" id="contact">
     <div class="container footer-inner">
       <div class="footer-left">
-        <span>Cruzzanna Hernandez</span>
-        <span class="sep" aria-hidden="true">&middot;</span>
-        <span>Los Angeles, CA</span>
+        <a href="mailto:cruzzannamh@gmail.com" class="footer-email">cruzzannamh@gmail.com</a>
+        <button type="button" class="footer-action" id="copy-email-btn" data-email="cruzzannamh@gmail.com">
+          <span id="copy-email-label">Copy email</span>
+        </button>
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <a
+          href="https://www.linkedin.com/in/cruzzannahernandez/"
+          class="footer-link"
+          target="_blank"
+          rel="noopener noreferrer"
+        >LinkedIn &#8599;</a>
       </div>
+
       <div class="footer-right">
-        <button type="button" class="footer-link-btn" id="footer-theme-btn">Switch Theme</button>
-        <span class="sep" aria-hidden="true">&middot;</span>
-        <a href="#top" class="footer-link">Back to top &uarr;</a>
+        <span class="footer-loc">Los Angeles, Northern California &amp; US Remote</span>
+        <span class="meta-sep" aria-hidden="true">&middot;</span>
+        <button type="button" class="footer-action" id="footer-theme-btn">Night mode</button>
+        <button
+          type="button"
+          class="footer-boogie-btn"
+          id="footer-boogie-btn"
+          aria-label="Say hi to Boogie"
+          title="Say hi to Boogie"
+        >
+          <svg width="20" height="20" viewBox="0 0 88 88" fill="none" aria-hidden="true">
+            <path d="M24 31c-6 2-11 9-12 20-1 8 1 13 4 13 3 0 6-6 7-13" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M64 31c6 2 11 9 12 20 1 8-1 13-4 13-3 0-6-6-7-13" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M24 34c1-13 9-21 20-21s19 8 20 21c1 9-1 19-6 24-3 3-8 5-14 5s-11-2-14-5c-5-5-7-15-6-24Z" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="34" cy="34" r="3.6" fill="currentColor"/>
+            <circle cx="54" cy="34" r="3.6" fill="currentColor"/>
+            <ellipse cx="44" cy="44" rx="5.5" ry="4" fill="currentColor"/>
+            <path d="M38.5 55v7.5c0 3.3 2.5 5.8 5.5 5.8s5.5-2.5 5.5-5.8V55" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </button>
       </div>
     </div>
   </footer>
 
-  <!-- ACCESSIBLE CASE STUDY MODAL -->
+  <!-- SLIDE-OVER CASE STUDY READER -->
   <div
-    class="modal-backdrop"
-    id="case-modal"
+    class="reader-backdrop"
+    id="case-reader"
     role="dialog"
     aria-modal="true"
-    aria-labelledby="modal-title"
+    aria-labelledby="reader-title"
     hidden
   >
-    <div class="modal-dialog" id="modal-dialog">
-      <div class="modal-topbar">
-        <div class="modal-eyebrow" id="modal-eyebrow"></div>
-        <button type="button" class="modal-close" id="modal-close" aria-label="Close case study">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="18" y1="6" x2="6" y2="18"></line>
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-          </svg>
+    <div class="reader-sheet" id="reader-sheet">
+      <div class="reader-topbar">
+        <span class="reader-kicker" id="reader-kicker"></span>
+        <button type="button" class="reader-close" id="reader-close" aria-label="Close case study">
+          <span>Close</span>
+          <span class="reader-esc" aria-hidden="true">Esc</span>
         </button>
       </div>
 
-      <div class="modal-scroll" id="modal-scroll">
-        <div class="modal-hero-slot" id="modal-hero-slot"></div>
+      <div class="reader-scroll" id="reader-scroll">
+        <header class="reader-header">
+          <h2 class="reader-title" id="reader-title"></h2>
+          <p class="reader-subtitle" id="reader-subtitle"></p>
+          <p class="reader-notice" id="reader-notice" hidden></p>
+        </header>
 
-        <div class="modal-header-block">
-          <h2 class="modal-title" id="modal-title"></h2>
-          <div class="modal-subtitle" id="modal-subtitle"></div>
-          <div class="modal-notice" id="modal-notice" hidden></div>
-          <div class="modal-stats" id="modal-stats"></div>
-        </div>
+        <div class="reader-media" id="reader-media"></div>
 
-        <div class="modal-sections" id="modal-sections"></div>
+        <dl class="reader-ledger" id="reader-stats"></dl>
+
+        <div class="reader-body" id="reader-body"></div>
       </div>
 
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary btn-sm" id="modal-prev">
-          &larr; Previous Case Study
+      <nav class="reader-footer" aria-label="Case study pagination">
+        <button type="button" class="reader-nav-btn" id="reader-prev">
+          <span class="reader-nav-dir">&larr; Previous</span>
+          <span class="reader-nav-name" id="reader-prev-name"></span>
         </button>
-        <button type="button" class="btn btn-primary btn-sm" id="modal-next">
-          Next Case Study &rarr;
+        <button type="button" class="reader-nav-btn reader-nav-next" id="reader-next">
+          <span class="reader-nav-dir">Next &rarr;</span>
+          <span class="reader-nav-name" id="reader-next-name"></span>
         </button>
-      </div>
+      </nav>
     </div>
   </div>
 
