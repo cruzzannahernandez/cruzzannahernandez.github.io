@@ -56,6 +56,7 @@ html[data-theme="dark"] {
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
 }
 
 body {
@@ -69,8 +70,13 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color 0.22s ease, color 0.22s ease;
+}
+
+main {
+  overflow-x: clip;
+  width: 100%;
 }
 
 body.reader-open {
@@ -296,6 +302,7 @@ html[data-theme="dark"] .icon-sun {
 .catalog-stage {
   position: relative;
   width: 100%;
+  max-width: 100%;
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -306,6 +313,7 @@ html[data-theme="dark"] .icon-sun {
 
 .catalog-row {
   width: 100%;
+  max-width: 100%;
   overflow: hidden;
 }
 
@@ -415,29 +423,33 @@ html[data-theme="dark"] .icon-sun {
 }
 
 .hero-bottom {
+  position: relative;
   display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 24px;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
 }
 
 .hero-bottom-main {
-  min-width: 0;
-  flex: 1 1 auto;
+  width: 100%;
+  max-width: 74ch;
+  margin: 0 auto;
 }
 
 .hero-intro {
-  margin: 0 0 16px;
+  margin: 0 auto 14px;
   font-size: 15px;
   line-height: 1.62;
   color: var(--ink-secondary);
-  max-width: 82ch;
+  max-width: 72ch;
 }
 
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 8px 10px;
   font-family: var(--font-mono);
   font-size: 12px;
@@ -465,6 +477,9 @@ html[data-theme="dark"] .icon-sun {
 }
 
 .catalog-toggle-btn {
+  position: absolute;
+  right: 28px;
+  bottom: 0;
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -689,8 +704,8 @@ html[data-theme="dark"] .icon-sun {
 .watch-stage {
   position: relative;
   width: 100%;
-  height: 344px;
-  margin-bottom: 14px;
+  height: 432px;
+  margin-bottom: 16px;
   overflow: visible;
   cursor: grab;
   touch-action: none;
@@ -716,10 +731,10 @@ html[data-theme="dark"] .icon-sun {
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 86px;
-  height: 86px;
-  margin-left: -43px;
-  margin-top: -43px;
+  width: 116px;
+  height: 116px;
+  margin-left: -58px;
+  margin-top: -58px;
   padding: 0;
   border: none;
   border-radius: 50%;
@@ -1803,11 +1818,27 @@ html[data-theme="light"] .boogie-card.is-toggled .boogie-photo {
    RESPONSIVE BREAKPOINTS
    ========================================================================== */
 
+@media (max-width: 960px) {
+  .catalog-toggle-btn {
+    position: static;
+  }
+
+  .watch-stage {
+    height: 364px;
+  }
+
+  .app-tile {
+    width: 88px;
+    height: 88px;
+    margin-left: -44px;
+    margin-top: -44px;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-bottom {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
+    align-items: center;
+    gap: 12px;
   }
 
   .exp-item {
@@ -1869,15 +1900,15 @@ html[data-theme="light"] .boogie-card.is-toggled .boogie-photo {
   }
 
   .watch-stage {
-    height: 336px;
+    height: 344px;
     overflow: hidden;
   }
 
   .app-tile {
-    width: 56px;
-    height: 56px;
-    margin-left: -28px;
-    margin-top: -28px;
+    width: 60px;
+    height: 60px;
+    margin-left: -30px;
+    margin-top: -30px;
   }
 
   .detail-strip {

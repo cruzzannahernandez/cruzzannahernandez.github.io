@@ -388,10 +388,15 @@
   var startTime = performance.now ? performance.now() : Date.now();
 
   function computeHexLayout() {
-    var stageW = watchStage ? watchStage.clientWidth : 1000;
+    var stageW = watchStage ? watchStage.clientWidth : 1200;
     var isCompact = stageW < 640;
+    var isMedium = stageW >= 640 && stageW < 960;
     var rows = isCompact ? [3, 4, 5, 4, 3] : [6, 7, 6];
-    var dx = isCompact ? Math.min(64, (stageW - 32) / 4.7) : Math.min(110, (stageW - 84) / 6.5);
+    var dx = isCompact
+      ? Math.min(66, (stageW - 36) / 4.6)
+      : isMedium
+        ? Math.min(114, (stageW - 88) / 6.6)
+        : Math.min(156, (stageW - 128) / 6.6);
     var dy = dx * 0.866;
     var totalRows = rows.length;
     var coords = [];
@@ -456,10 +461,11 @@
       focusY = Math.sin(t * 0.00042) * (isCompact ? 32 : 44);
     }
 
-    var lensRadius = isCompact ? 132 : 215;
-    var maxLiftScale = pointerActive ? 1.26 : 1.14;
-    var minEdgeScale = pointerActive ? 0.84 : 0.91;
-    var pushStrength = pointerActive ? (isCompact ? 10 : 16) : 5;
+    var isMedium = stageW >= 640 && stageW < 960;
+    var lensRadius = isCompact ? 132 : (isMedium ? 215 : 275);
+    var maxLiftScale = pointerActive ? 1.24 : 1.13;
+    var minEdgeScale = pointerActive ? 0.85 : 0.92;
+    var pushStrength = pointerActive ? (isCompact ? 10 : 18) : 6;
 
     for (var i = 0; i < nodeStates.length; i++) {
       var n = nodeStates[i];
@@ -497,7 +503,7 @@
       var targetX = baseX + pushX;
       var targetY = baseY + pushY;
 
-      var pad = isCompact ? 32 : 44;
+      var pad = isCompact ? 34 : (isMedium ? 48 : 64);
       var maxX = stageW / 2 - pad;
       var maxY = stageH / 2 - pad;
       if (targetX > maxX) targetX = maxX;
