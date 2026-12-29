@@ -1034,6 +1034,27 @@
     }
   });
   /* ------------------------------------------------------------------------
+     Apple-Style Continuous Gliding Campaign Catalog Pause / Play Control
+     ------------------------------------------------------------------------ */
+  var catalogStage = document.getElementById('catalog-stage');
+  var catalogToggleBtn = document.getElementById('catalog-toggle-btn');
+  var catalogToggleLabel = document.getElementById('catalog-toggle-label');
+
+  if (catalogStage && catalogToggleBtn) {
+    catalogToggleBtn.addEventListener('click', function () {
+      var paused = catalogStage.classList.toggle('is-paused');
+      catalogToggleBtn.setAttribute('aria-pressed', paused ? 'true' : 'false');
+      catalogToggleBtn.setAttribute(
+        'aria-label',
+        paused ? 'Play campaign catalog motion' : 'Pause campaign catalog motion'
+      );
+      if (catalogToggleLabel) {
+        catalogToggleLabel.textContent = paused ? 'Play' : 'Pause';
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Interactive Volunteer & Community 3D Flip Cards
      ------------------------------------------------------------------------ */
   var flipCards = document.querySelectorAll('[data-flip-card]');

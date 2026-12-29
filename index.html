@@ -23,7 +23,7 @@
       }
     })();
   </script>
-  <link rel="stylesheet" href="styles.css?v=20261228b">
+  <link rel="stylesheet" href="styles.css?v=20261228c">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -31,7 +31,16 @@
   <!-- SINGLE-ROW HEADER -->
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a href="#top" class="wordmark" aria-label="Cruzzanna Hernandez home">Cruzzanna Hernandez</a>
+      <a href="#top" class="wordmark" aria-label="Cruzzanna Hernandez home">
+        <img
+          src="assets/headshot.webp"
+          alt="Cruzzanna Hernandez"
+          width="32"
+          height="32"
+          class="wordmark-avatar"
+        >
+        <span>Cruzzanna Hernandez</span>
+      </a>
 
       <div class="header-right">
         <nav class="site-nav" aria-label="Primary navigation">
@@ -86,45 +95,217 @@
   </header>
 
   <main id="main-content">
-    <!-- 01. COMPACT HERO SPREAD -->
-    <section class="hero">
-      <div class="container">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <p class="hero-role">Campaign Manager | Client: Hulu &amp; Disney+ &middot; Publicis Media</p>
-            <h1 class="hero-headline">
-              Media strategy, product testing, and <span class="nowrap">live-brand</span> execution.
-            </h1>
-            <p class="hero-intro">
-              I plan and run full-funnel paid social campaigns and beta ad product tests across eight platforms for Hulu &amp; Disney+ entertainment releases, evergreen subscriber acquisition, and marquee live sports tentpoles. Before moving agency-side, I spent nearly two seasons working NFL days with the Los Angeles Chargers and NBA game nights center-court with the Los Angeles Clippers.
-            </p>
+    <!-- 01. HERO + APPLE-STYLE CONTINUOUS CAMPAIGN COVER CATALOG -->
+    <section class="hero" aria-label="Introduction and campaign catalog">
+      <div class="container hero-top">
+        <p class="hero-role">Campaign Manager | Client: Hulu &amp; Disney+ &middot; Publicis Media</p>
+        <h1 class="hero-headline">
+          Media strategy, product testing, and <span class="nowrap">live-brand</span> execution.
+        </h1>
+      </div>
 
-            <div class="hero-meta">
-              <span class="meta-clock" id="la-clock" aria-live="off">Los Angeles, CA &middot; --:-- PT</span>
-              <span class="meta-sep" aria-hidden="true">/</span>
-              <a href="mailto:cruzzannamh@gmail.com" class="inline-link">cruzzannamh@gmail.com</a>
-              <span class="meta-sep" aria-hidden="true">/</span>
-              <a
-                href="https://www.linkedin.com/in/cruzzannahernandez/"
-                class="inline-link"
-                target="_blank"
-                rel="noopener noreferrer"
-              >LinkedIn &#8599;</a>
-            </div>
+      <!-- FULL-WIDTH CONTINUOUS GLIDING CAMPAIGN CATALOG -->
+      <div class="catalog-stage" id="catalog-stage" aria-label="Selected Hulu and Disney+ paid social campaigns">
+        <div class="catalog-track" id="catalog-track">
+          <!-- SET 1 -->
+          <div class="catalog-set">
+            <figure class="campaign-card">
+              <img src="assets/campaign_01_paradise.webp" alt="Hulu Paradise campaign key art" class="campaign-img" loading="eager">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Paradise</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_02_omitb_s5.jpg" alt="Only Murders in the Building Season 5 Hulu campaign key art" class="campaign-img" loading="eager">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Only Murders in the Building &middot; S5</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_03_omitb_s6.jpg" alt="Only Murders in the Building Season 6 Only Murders in London campaign key art" class="campaign-img" loading="eager">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu on Disney+</span>
+                <span class="campaign-title">Only Murders in London &middot; S6</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_04_jamie_foxx.webp" alt="Jamie Foxx Take Care of Yourself Hulu comedy special key art" class="campaign-img" loading="eager">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Comedy Special</span>
+                <span class="campaign-title">Jamie Foxx: Take Care of Yourself</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_05_mormon_wives_oc.webp" alt="The Secret Lives of Mormon Wives Orange County Hulu key art" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Secret Lives of Mormon Wives: OC</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_06_mormon_wives_s5.jpg" alt="The Secret Lives of Mormon Wives Season 5 Hulu on Disney+ key art" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu on Disney+</span>
+                <span class="campaign-title">Secret Lives of Mormon Wives &middot; S5</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_07_cowboys_eagles.jpg" alt="" aria-hidden="true" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_07_cowboys_eagles.jpg" alt="Cowboys vs Eagles Monday Night Football on Disney+" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; MNF</span>
+                <span class="campaign-title">Cowboys vs. Eagles</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_08_knicks_spurs.jpg" alt="" aria-hidden="true" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_08_knicks_spurs.jpg" alt="Spurs at Knicks NBA on Christmas Day on Disney+" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; NBA Christmas</span>
+                <span class="campaign-title">Spurs at Knicks</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_09_lions_giants.jpg" alt="" aria-hidden="true" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_09_lions_giants.jpg" alt="Giants vs Lions Monday Night Football on Disney+" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; MNF</span>
+                <span class="campaign-title">Giants vs. Lions</span>
+              </figcaption>
+            </figure>
           </div>
 
-          <div class="hero-aside">
-            <figure class="portrait-frame">
-              <img
-                src="assets/headshot.webp"
-                alt="Studio portrait of Cruzzanna Hernandez wearing a black blazer"
-                width="1000"
-                height="667"
-                class="portrait-img"
-              >
+          <!-- SET 2 (seamless loop clone) -->
+          <div class="catalog-set" aria-hidden="true">
+            <figure class="campaign-card">
+              <img src="assets/campaign_01_paradise.webp" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Paradise</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_02_omitb_s5.jpg" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Only Murders in the Building &middot; S5</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_03_omitb_s6.jpg" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu on Disney+</span>
+                <span class="campaign-title">Only Murders in London &middot; S6</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_04_jamie_foxx.webp" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Comedy Special</span>
+                <span class="campaign-title">Jamie Foxx: Take Care of Yourself</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_05_mormon_wives_oc.webp" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu Original</span>
+                <span class="campaign-title">Secret Lives of Mormon Wives: OC</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card">
+              <img src="assets/campaign_06_mormon_wives_s5.jpg" alt="" class="campaign-img" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Hulu on Disney+</span>
+                <span class="campaign-title">Secret Lives of Mormon Wives &middot; S5</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_07_cowboys_eagles.jpg" alt="" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_07_cowboys_eagles.jpg" alt="" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; MNF</span>
+                <span class="campaign-title">Cowboys vs. Eagles</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_08_knicks_spurs.jpg" alt="" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_08_knicks_spurs.jpg" alt="" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; NBA Christmas</span>
+                <span class="campaign-title">Spurs at Knicks</span>
+              </figcaption>
+            </figure>
+
+            <figure class="campaign-card campaign-card-framed">
+              <img src="assets/campaign_09_lions_giants.jpg" alt="" class="campaign-bg-blur" loading="lazy">
+              <img src="assets/campaign_09_lions_giants.jpg" alt="" class="campaign-img-fit" loading="lazy">
+              <figcaption class="campaign-scrim">
+                <span class="campaign-kicker">Disney+ Live Sports &middot; MNF</span>
+                <span class="campaign-title">Giants vs. Lions</span>
+              </figcaption>
             </figure>
           </div>
         </div>
+      </div>
+
+      <div class="container hero-bottom">
+        <div class="hero-bottom-main">
+          <p class="hero-intro">
+            I plan and run full-funnel paid social campaigns and beta ad product tests across eight platforms for Hulu &amp; Disney+ entertainment releases, evergreen subscriber acquisition, and marquee live sports tentpoles. Before moving agency-side, I spent nearly two seasons working NFL days with the Los Angeles Chargers and NBA game nights center-court with the Los Angeles Clippers.
+          </p>
+
+          <div class="hero-meta">
+            <span class="meta-clock" id="la-clock" aria-live="off">Los Angeles, CA &middot; --:-- PT</span>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <a href="mailto:cruzzannamh@gmail.com" class="inline-link">cruzzannamh@gmail.com</a>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <a
+              href="https://www.linkedin.com/in/cruzzannahernandez/"
+              class="inline-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >LinkedIn &#8599;</a>
+          </div>
+        </div>
+
+        <button
+          type="button"
+          class="catalog-toggle-btn"
+          id="catalog-toggle-btn"
+          aria-label="Pause campaign catalog motion"
+          aria-pressed="false"
+          title="Pause / Play campaign strip"
+        >
+          <span class="catalog-icon-pause" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+              <rect x="3" y="2.5" width="3.5" height="11" rx="0.8"/>
+              <rect x="9.5" y="2.5" width="3.5" height="11" rx="0.8"/>
+            </svg>
+          </span>
+          <span class="catalog-icon-play" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="currentColor">
+              <polygon points="4,2.5 13.5,8 4,13.5"/>
+            </svg>
+          </span>
+          <span class="catalog-toggle-label" id="catalog-toggle-label">Pause</span>
+        </button>
       </div>
     </section>
 
@@ -847,6 +1028,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=20261228b"></script>
+  <script src="app.js?v=20261228c"></script>
 </body>
 </html>
