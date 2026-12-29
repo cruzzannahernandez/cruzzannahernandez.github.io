@@ -4,7 +4,7 @@
    - Live 12-hour Los Angeles PT clock
    - Full-Width Borderless Apple Watch Honeycomb App Cluster
    - Interactive Boogie Stencil <-> Real Photo Easter Egg
-   - Accessible Slide-Over Case Study Reader (keyboard + Prev/Next)
+   - Accessible Slide-Over Featured Work Reader (keyboard + Prev/Next)
    - 1-click Copy Email & Mobile Menu
    ========================================================================== */
 
@@ -89,116 +89,134 @@
   var CASE_STUDIES = {
     publicis: {
       index: '01',
-      shortTitle: 'Hulu & Disney+ Paid Social',
+      shortTitle: 'King of the Hill S15 Launch',
       kicker: '01 / Publicis Media (Client: Hulu & Disney+)',
-      title: 'Hulu & Disney+ Paid Social & Live Sports',
-      subtitle: 'Campaign Manager | Client: Hulu & Disney+ · June 2025 – Present · Burbank, CA',
+      title: 'King of the Hill Season 15: First-to-Hulu Launch on Discord & Reddit',
+      subtitle: 'Campaign Manager | Client: Hulu & Disney+ · 3 New-to-Hulu Community Activations',
       notice: '',
-      mediaType: 'image-and-specimen',
-      imageSrc: 'assets/publicis_ads.jpg',
-      imageAlt: 'Live Hulu and Disney+ paid social ad formats across Snapchat, TikTok, Reddit, and social feeds',
-      imageCaption: 'Selected live in-market paid social ad formats and beta units across Snapchat, TikTok, Reddit, and Hulu / Disney+ campaigns.',
-      specimenHead: ['Campaign Scope', '8 Platforms'],
-      specimenRows: [
-        ['Platforms (8)', 'Meta, TikTok, Snapchat, Pinterest, Reddit, X, LinkedIn, Discord'],
-        ['Live Sports', 'Monday Night Football, College Football, NBA on Christmas Day'],
-        ['Execution', '50+ ad formats QA\u2019d, 6+ beta partners, influencer paid amplification'],
-        ['Reporting', 'Weekly and ad hoc reporting, post-campaign wrap decks in Google Slides']
+      mediaType: 'koth-showcase',
+      videoSrc: 'assets/koth_hero_quest.mp4',
+      videoPoster: 'assets/koth_discord_quest.png',
+      videoCaption: 'Discord Hero Quest Home Takeover preview driving viewers directly to the Hulu Season 15 landing page and Mission Quest.',
+      discordGallery: [
+        {
+          src: 'assets/koth_discord_quest.png',
+          alt: 'King of the Hill Season 15 Discord Hero Quest Home Takeover and Available Quests placement',
+          caption: 'Discord Hero Quest Home Takeover & Quests hub placement.'
+        },
+        {
+          src: 'assets/koth_discord_orbs.png',
+          alt: 'King of the Hill Season 15 Discord Orbs 840 completion reward modal',
+          caption: 'Discord Mission Quest completion modal awarding 840 Discord Orbs.'
+        }
       ],
-      specimenFoot: 'Measurement: Brand Lift Studies, cross-pillar testing, CTR, CPC, VCR, CPVC, ThruPlay',
+      snooSrc: 'assets/koth_reddit_snoos.png',
+      snooAlt: 'Custom King of the Hill Reddit Snoo Avatars featuring Hank Hill, Peggy Hill, Bobby Hill, and Dale Gribble',
+      snooCaption: 'Custom Reddit Snoo Avatars (Hank, Peggy, Bobby, and Dale) saved 202,000+ times by Redditors.',
+      specimenHead: ['Campaign Architecture', '3 First-to-Hulu Formats'],
+      specimenRows: [
+        ['Discord Hero Quest', '3.05% CTR driving traffic directly into the Hulu S15 landing page and Mission Quest'],
+        ['Discord Mission Quest', 'Custom lawnmower mini-game: 156,000 starts, 3y 9m total playtime, 4m 39s avg. active time, 0.44% CTR (vs. 0.13% US benchmark)'],
+        ['Discord Video Quest', 'Pre-release 1:50 full trailer: 7.63M impressions (vs. 6.07M planned), 91% completion rate, 98.4% Bobby Hill avatar claim rate'],
+        ['Reddit Snoo Avatars', 'Custom Hank, Peggy, Bobby & Dale avatars driving 202,000+ user saves']
+      ],
+      specimenFoot: 'All three interactive activations launched as first-to-Hulu formats for Season 15.',
       stats: [
-        { val: '$2M', lbl: 'Avg. campaign budgets' },
-        { val: '8', lbl: 'Paid social platforms' },
-        { val: '40+', lbl: 'Brand & Originals releases' },
-        { val: '50+', lbl: 'Ad formats QA\u2019d' }
+        { val: '3y 9m', lbl: 'Mission Quest playtime' },
+        { val: '202K+', lbl: 'Reddit avatar saves' },
+        { val: '3.05%', lbl: 'Hero Quest CTR' },
+        { val: '98.4%', lbl: 'Avatar reward claims' }
       ],
       challenge:
-        'Launching 40+ Hulu and Disney+ Brand and Originals releases alongside evergreen Subscriber Acquisition and marquee live sports tentpoles, including Monday Night Football, College Football, and NBA on Christmas Day, demands disciplined cross-platform planning, clean high-volume ad trafficking, and full-delivery pacing across eight distinct social environments.',
+        'Bringing back an iconic animated comedy for Season 15 meant reaching superfans and gaming-adjacent communities in spaces where standard social video alone blends into the feed. Launching three untested, first-to-Hulu interactive formats across Discord and Reddit in a single season required tight creative coordination, partner alignment, and clean pre-release and launch-week pacing.',
       role:
-        'As Campaign Manager for Hulu & Disney+ at Publicis Media, I own end-to-end paid social planning and execution: translating briefs into multi-platform plans, allocating $2M average budgets, selecting best-fit ad formats, leading 50+ format trafficking and QA, evaluating and launching beta ad products with 6+ platform partners, coordinating measurement studies, and producing weekly and ad hoc reporting plus post-campaign wrap decks in Google Slides.',
+        'As Campaign Manager for Hulu & Disney+ at Publicis Media, I partnered directly with Discord, Reddit, Hulu Marketing, and creative teams to scope, traffic, and launch three first-to-Hulu activations for King of the Hill Season 15, tracking live delivery and compiling post-campaign performance readouts in Google Slides.',
       execution: [
-        '<strong>Multi-Platform Planning &amp; Budget Pacing:</strong> Allocate $2M average budgets across 8 social platforms (Meta, TikTok, Snapchat, Pinterest, Reddit, X, LinkedIn, Discord), pacing live delivery to hit full delivery and shifting spend mid-flight across audiences and placements based on efficiency.',
-        '<strong>50+ Format Ad Trafficking &amp; QA:</strong> Build, configure, and QA high-volume campaigns across 50+ ad formats while managing creative assets, copy deliverables, and partner approvals ahead of launch.',
-        '<strong>Beta Ad Product Launches (6+ Partners):</strong> Work with 6+ social platform partners during campaign planning to evaluate beta ad products, secure pre-launch approval, test in-market, and report results to inform future adoption.',
-        '<strong>Influencer Paid Amplification &amp; Genre Benchmarking:</strong> Partner with Hulu Marketing, Creative, Influencer, Analytics, Strategy, and Platform teams to boost influencer assets alongside standard promo creative and benchmark performance by genre.',
-        '<strong>Measurement &amp; Reporting:</strong> Coordinate Brand Lift Studies and cross-pillar testing; pull platform performance data (CTR, CPC, VCR, CPVC, ThruPlay, impressions, ER, VVR) for weekly and ad hoc reporting and post-campaign wrap decks in Google Slides.'
+        '<strong>Discord Hero Quest Home Takeover:</strong> Coordinated high-impact Home Takeover assets and landing destinations to funnel Discord users straight to the Hulu Season 15 page and directly into the Mission Quest ecosystem, driving a 3.05% CTR.',
+        '<strong>Discord Mission Quest + Orbs (Custom Lawnmower Game):</strong> Collaborated with the Discord team on a custom playable King of the Hill lawnmower obstacle game rewarding users with Discord Orbs upon completion, generating 156,000 quest starts, 3 years and 9 months of cumulative playtime, 4m 39s average active engagement (beating the 4m 37s global benchmark), and a 0.44% CTR (more than 3x the 0.13% US benchmark).',
+        '<strong>Pre-Release Discord Video Quest:</strong> Managed pre-release delivery using the full 1-minute 50-second trailer asset, pacing in full to exceed the 6.07M planned goal with 7.63M impressions, holding a 91% completion rate (matching Season 14 despite the full-length cut), and driving a 98.4% claim rate for the Bobby Hill avatar decoration (above the 97.8% partner benchmark).',
+        '<strong>Custom Reddit Snoo Avatars:</strong> Partnered with Reddit to bring custom Hank, Peggy, Bobby, and Dale Snoo Avatars to life for fans to equip across the platform, earning over 202,000 avatar saves.'
       ],
       impact:
-        'Scaled paid social execution across 40+ Brand and Originals releases, evergreen Subscriber Acquisition, and major Disney+ live sports events across 8 social platforms, maintaining clean QA across 50+ ad formats, piloting approved beta products with 6+ partners, and delivering clear post-campaign wrap decks in Google Slides to guide upcoming launches.'
+        'Delivered all three first-to-Hulu community formats smoothly across pre-release and launch, outperforming platform benchmarks across CTR, active engagement time, impression delivery (7.63M vs. 6.07M planned), and reward claims (98.4%), while giving Hulu Marketing a proven blueprint for fandom-native activations on future tentpoles.'
     },
 
     chargers: {
       index: '02',
-      shortTitle: 'LA Chargers Member Gifting',
+      shortTitle: '2025 Chargers STM Gift',
       kicker: '02 / Los Angeles Chargers (NFL)',
-      title: '45,000+ Season Ticket Member Gifting & Events',
-      subtitle: 'Membership Associate · Oct 2023 – June 2025 · Los Angeles, CA',
+      title: '2025 Season Ticket Member Gift Rollout',
+      subtitle: 'Membership Associate · Concept Pitch to 45,000+ Member Delivery · Los Angeles, CA',
       notice: '',
       mediaType: 'gallery',
       gallery: [
         {
-          src: 'assets/chargers_sofi_solo.webp',
-          alt: 'Cruzzanna Hernandez in a Los Angeles Chargers blazer overlooking the SoFi Stadium NFL field',
-          pos: '50% 38%',
-          caption: 'Game-day Season Ticket Member operations overlooking the field at SoFi Stadium.'
+          src: 'assets/chargers_stm_gift_box.jpg',
+          alt: '2025 Los Angeles Chargers Season Ticket Member collector box with Coach Jim Harbaugh bobblehead and LA Chargers water bottle',
+          pos: '50% 42%',
+          caption: '2025 collector box featuring the custom Coach Jim Harbaugh bobblehead and LA Chargers insulated water bottle.'
         },
         {
-          src: 'assets/chargers_event_team.webp',
-          alt: 'Cruzzanna Hernandez on-site with the Los Angeles Chargers event team',
-          pos: '50% 62%',
-          caption: 'On-site with the Chargers event team running exclusive Season Ticket Member events.'
+          src: 'assets/chargers_stm_pin_set.jpg',
+          alt: 'Limited-edition 2025 Los Angeles Chargers nine-home-game enamel pin set from Week 1 Sao Paulo through Week 17',
+          pos: '50% 50%',
+          contain: true,
+          caption: 'Limited-edition 2025 nine-home-game enamel pin set spanning Week 1 in S\u00e3o Paulo through Week 17.'
         }
       ],
       stats: [
-        { val: '45,000+', lbl: 'STM gift rollout' },
-        { val: '90%', lbl: '2024 renewal rate' },
-        { val: '5', lbl: 'Exclusive STM events' },
-        { val: '50+', lbl: 'Daily CRM touchpoints' }
+        { val: '45,000+', lbl: 'Members shipped' },
+        { val: '3 Items', lbl: 'Custom collector box' },
+        { val: '9 Pins', lbl: '2025 home-game set' },
+        { val: 'Preseason', lbl: 'Delivered on time' }
       ],
       challenge:
-        'Retaining 45,000+ NFL Season Ticket Members in a crowded Los Angeles sports market requires memorable member touchpoints, smooth on-site event logistics, and responsive account communication through the season and renewal window.',
+        'The prior season, Chargers Season Ticket Members did not receive their annual gifts until halfway through the NFL schedule. For 2025, our biggest constraint was strict turnaround time: creating a genuinely memorable three-item collector gift while locking in vendors who could deliver custom bobbleheads at a competitive cost and hit every fulfillment deadline ahead of the 2025 preseason.',
       role:
-        'As Membership Associate with the Los Angeles Chargers, I partnered with product and merchandising teams to benchmark NFL gifting and pitch the annual Season Ticket Member gift, coordinated outreach and on-site logistics across 5 exclusive STM events, and managed high-volume Salesforce CRM communications.',
+        'As Membership Associate, I conducted competitive NFL gifting research, reviewed fan and member feedback, partnered with Merchandising and Marketing to develop and pitch the 2025 gift concept to the entire Membership team, and coordinated vendor timelines, packaging, and shipping across 45,000+ Season Ticket Members.',
       execution: [
-        '<strong>NFL Gifting Benchmarking &amp; Pitch:</strong> Researched gifting programs across the NFL with product and merchandising teams, then conceptualized and pitched the annual Season Ticket Member gift.',
-        '<strong>45,000+ Member Rollout Logistics:</strong> Coordinated cross-functional fulfillment timelines, vendor milestones, and rollout logistics to deliver the annual gift cleanly across 45,000+ Season Ticket Members.',
-        '<strong>5 Exclusive STM Events:</strong> Managed member outreach, pre-event logistics, and on-site execution for 5 exclusive Season Ticket Member events built to deepen member loyalty across the season.',
-        '<strong>Salesforce CRM Operations:</strong> Handled 50+ daily inbound and outbound member touchpoints in Salesforce CRM, resolving account questions and turning member feedback into retention improvements.'
+        '<strong>NFL Benchmarking &amp; Member Feedback Research:</strong> Audited Season Ticket Member gifts across other NFL franchises and synthesized direct fan and member feedback to identify keepsakes with real collectible and everyday value.',
+        '<strong>Cross-Functional Concepting &amp; Full-Team Pitch:</strong> Partnered with Merchandising and Marketing to build the three-piece 2025 collector box (a custom Coach Jim Harbaugh bobblehead, an LA Chargers water bottle, and a limited-edition pin set featuring all nine 2025 home games) and pitched the proposal to the full Membership team.',
+        '<strong>Vendor Selection Under Cost &amp; Deadline Pressure:</strong> Evaluated custom bobblehead and production partners to balance unit pricing and build quality without risking the tight pre-season manufacturing calendar.',
+        '<strong>Packaging &amp; 45,000+ Member Fulfillment:</strong> Coordinated end-to-end production schedules, custom collector packaging, and shipping waves to deliver boxes to 45,000+ Season Ticket Members before preseason play kicked off.'
       ],
       impact:
-        'Contributed to a 90% 2024 Season Ticket Member renewal rate, carried the annual STM gift from competitive benchmarking and pitch through a 45,000+ member rollout, and sustained attentive service across 50+ daily Salesforce CRM touchpoints.'
+        'Reversed the prior year\u2019s mid-season fulfillment delay by delivering the complete 2025 Season Ticket Member collector box to 45,000+ fans ahead of the 2025 preseason, turning a past operational pain point into an early-season highlight for members.'
     },
 
     clippers: {
       index: '03',
-      shortTitle: 'LA Clippers Live Activations',
+      shortTitle: 'Clippers HBCU Night',
       kicker: '03 / Los Angeles Clippers (NBA)',
-      title: '540+ Live In-Arena Sponsor Activations',
-      subtitle: 'Brand Activations Coordinator · Aug 2023 – May 2025 · Los Angeles, CA',
+      title: 'LA Clippers HBCU Night: Lead Activations & Halftime Show',
+      subtitle: 'Brand Activations Coordinator · Full-Game Lead · Los Angeles, CA',
       notice: '',
-      mediaType: 'single-image',
+      mediaType: 'photo-and-youtube',
+      youtubeThumb: 'assets/clippers_hbcu_thumb.jpg',
+      youtubeUrl: 'https://youtu.be/n08rMtRPSr8',
+      youtubeCaption: 'Live halftime showcase footage from LA Clippers HBCU Night.',
       imageSrc: 'assets/clippers_court_solo.webp',
       imageAlt: 'Cruzzanna Hernandez standing center-court on the Los Angeles Clippers floor wearing a live production headset',
       imagePos: '50% 22%',
-      imageCaption: 'Center-court on headset prior to tip-off, coordinating live in-arena sponsor cues.',
+      imageCaption: 'Center-court on headset coordinating rehearsals, talent placements, and live activation cues.',
       stats: [
-        { val: '540+', lbl: 'Activations per season' },
-        { val: '42', lbl: 'NBA home games' },
-        { val: '13', lbl: 'Promotions per game' },
-        { val: 'Live', lbl: 'Broadcast deadlines' }
+        { val: '10', lbl: 'HBCU schools hosted' },
+        { val: 'Up to 40', lbl: 'School reps on-site' },
+        { val: 'Co-Host', lbl: 'Nick Cannon live cues' },
+        { val: 'Full Game', lbl: 'Lead activations owner' }
       ],
       challenge:
-        'Live NBA game nights move on tight broadcast clocks where corporate sponsors, celebrity and talent appearances, arena operations, and fan promotions must hit exact 60-second pregame, timeout, and halftime windows across 42 home games.',
+        'Theme nights compress far more moving parts into fixed NBA broadcast windows than a typical game. For LA Clippers HBCU Night, hosting 10 visiting HBCU school groups for a high-energy halftime showcase while integrating celebrity co-host Nick Cannon across live in-arena segments left zero margin for missed scripts, late staging, or blown timeout clocks.',
       role:
-        'As Brand Activations Coordinator for the Los Angeles Clippers, I directed live on-court pregame, timeout, and halftime brand activations, coordinating partner compliance, messaging cues, talent integrations, and real-time troubleshooting on headset with arena operations and production crews.',
+        'I took lead across the entire game\u2019s live activations for Clippers HBCU Night, serving as the main on-floor coordinator managing Nick Cannon\u2019s scripts, rehearsals, and arena placements while overseeing the 10-school HBCU halftime show and full-game activation schedule.',
       execution: [
-        '<strong>42-Game Live Brand Direction:</strong> Directed on-site live brand activations across 42 NBA home games, upholding brand and sponsor standards in front of arena crowds and live broadcasts.',
-        '<strong>13 Sponsor Promotions Per Night:</strong> Executed 13 high-visibility promotions per game (540+ live sponsor activations per season), coordinating live messaging cues, fan participation, and sponsor deliverables in real time.',
-        '<strong>Talent &amp; Cross-Functional Run-of-Show:</strong> Coordinated celebrity and talent integrations with corporate partnerships, arena operations, and production teams to keep integrated activation timelines synchronized.',
-        '<strong>Real-Time Floor Troubleshooting:</strong> Resolved live bottlenecks and cue adjustments immediately under broadcast deadlines to protect both sponsor commitments and fan energy.'
+        '<strong>Full-Game Activation Leadership:</strong> Owned end-to-end activation coordination across the entire HBCU Night run-of-show, aligning game operations, live production crews, and in-arena partner cues from pregame through final buzzer.',
+        '<strong>Celebrity Co-Host Coordination (Nick Cannon):</strong> Served as the point person for co-host Nick Cannon, making sure every segment script was finalized and in hand, running pre-game rehearsals, and directing his exact arena placements and live cues throughout the night.',
+        '<strong>10-School HBCU Halftime Showcase:</strong> Coordinated check-in, staging, and on-court transitions for 10 HBCU schools (up to 4 representatives per school) participating in the featured halftime performance.',
+        '<strong>Live Floor Cueing on Headset:</strong> Managed real-time pacing on headset with broadcast production and arena operations to keep celebrity segments, school groups, and sponsor hits locked to exact NBA game-clock windows.'
       ],
       impact:
-        'Delivered 540+ live sponsor activations per season across 42 NBA home games on live broadcast clocks, ensuring full sponsor compliance, smooth talent integrations, and memorable in-arena moments.'
+        'Executed a seamless, high-energy HBCU Night across the full game and halftime show, keeping 10 HBCU school groups, celebrity co-host Nick Cannon, and live arena production synchronized with zero missed broadcast cues.'
     },
 
     'ai-ops': {
@@ -693,7 +711,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     Slide-Over Case Study Reader
+     Slide-Over Featured Work Reader
      ------------------------------------------------------------------------ */
   var reader = document.getElementById('case-reader');
   var readerSheet = document.getElementById('reader-sheet');
@@ -715,6 +733,74 @@
   var lastFocusedEl = null;
 
   function renderMedia(data) {
+    if (data.mediaType === 'koth-showcase') {
+      var dFigs = '';
+      for (var d = 0; d < data.discordGallery.length; d++) {
+        var dItem = data.discordGallery[d];
+        dFigs +=
+          '<figure class="reader-figure">' +
+            '<img src="' + dItem.src + '" alt="' + dItem.alt + '" class="reader-gallery-contain">' +
+            '<figcaption class="reader-figcaption">' + dItem.caption + '</figcaption>' +
+          '</figure>';
+      }
+      var kRows = '';
+      for (var kr = 0; kr < data.specimenRows.length; kr++) {
+        kRows +=
+          '<div class="specimen-row">' +
+            '<dt>' + data.specimenRows[kr][0] + '</dt>' +
+            '<dd>' + data.specimenRows[kr][1] + '</dd>' +
+          '</div>';
+      }
+      return (
+        '<div class="reader-media-stack">' +
+          '<figure class="reader-figure">' +
+            '<video class="reader-video-frame" controls playsinline preload="metadata">' +
+              '<source src="' + data.videoSrc + '#t=1.2" type="video/mp4">' +
+            '</video>' +
+            '<figcaption class="reader-figcaption">' + data.videoCaption + '</figcaption>' +
+          '</figure>' +
+          '<div class="reader-gallery">' + dFigs + '</div>' +
+          '<figure class="reader-figure">' +
+            '<img src="' + data.snooSrc + '" alt="' + data.snooAlt + '" class="reader-banner-img">' +
+            '<figcaption class="reader-figcaption">' + data.snooCaption + '</figcaption>' +
+          '</figure>' +
+          '<div class="specimen-sheet">' +
+            '<div class="specimen-head">' +
+              '<span>' + data.specimenHead[0] + '</span>' +
+              '<span>' + data.specimenHead[1] + '</span>' +
+            '</div>' +
+            '<dl class="specimen-rows">' + kRows + '</dl>' +
+            (data.specimenFoot ? '<div class="specimen-foot">' + data.specimenFoot + '</div>' : '') +
+          '</div>' +
+        '</div>'
+      );
+    }
+
+    if (data.mediaType === 'photo-and-youtube') {
+      return (
+        '<div class="reader-media-stack">' +
+          '<figure class="reader-figure">' +
+            '<a class="reader-yt-card" href="' + data.youtubeUrl + '" target="_blank" rel="noopener noreferrer" aria-label="Watch LA Clippers HBCU Night Halftime Performance on YouTube">' +
+              '<img src="' + data.youtubeThumb + '" alt="LA Clippers HBCU Night Halftime Performance live broadcast footage" class="reader-yt-thumb">' +
+              '<span class="reader-yt-overlay">' +
+                '<span class="reader-yt-pill">' +
+                  '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>' +
+                  '<span>Watch HBCU Night Halftime &#8599;</span>' +
+                '</span>' +
+              '</span>' +
+            '</a>' +
+            '<figcaption class="reader-figcaption">' +
+              data.youtubeCaption + ' <a href="' + data.youtubeUrl + '" target="_blank" rel="noopener noreferrer">Open on YouTube &#8599;</a>' +
+            '</figcaption>' +
+          '</figure>' +
+          '<figure class="reader-figure">' +
+            '<img src="' + data.imageSrc + '" alt="' + data.imageAlt + '" class="reader-single-img" style="object-position: ' + (data.imagePos || '50% 25%') + ';">' +
+            (data.imageCaption ? '<figcaption class="reader-figcaption">' + data.imageCaption + '</figcaption>' : '') +
+          '</figure>' +
+        '</div>'
+      );
+    }
+
     if (data.mediaType === 'image-and-specimen') {
       var rHtml = '';
       for (var k = 0; k < data.specimenRows.length; k++) {
@@ -765,9 +851,10 @@
       var figs = '';
       for (var g = 0; g < data.gallery.length; g++) {
         var item = data.gallery[g];
+        var imgClass = item.contain ? 'reader-gallery-contain-dark' : 'reader-gallery-img';
         figs +=
           '<figure class="reader-figure">' +
-            '<img src="' + item.src + '" alt="' + item.alt + '" class="reader-gallery-img" style="object-position: ' + item.pos + ';">' +
+            '<img src="' + item.src + '" alt="' + item.alt + '" class="' + imgClass + '" style="object-position: ' + item.pos + ';">' +
             '<figcaption class="reader-figcaption">' + item.caption + '</figcaption>' +
           '</figure>';
       }
@@ -848,17 +935,34 @@
     }
   }
 
+  function stopReaderMedia() {
+    if (!readerMedia) return;
+    var videos = readerMedia.querySelectorAll('video');
+    for (var v = 0; v < videos.length; v++) {
+      try { videos[v].pause(); } catch (e) {}
+    }
+    var iframes = readerMedia.querySelectorAll('iframe');
+    for (var f = 0; f < iframes.length; f++) {
+      iframes[f].src = '';
+    }
+  }
+
   function openReader(caseId, triggerEl) {
     lastFocusedEl = triggerEl || document.activeElement;
     renderReader(caseId);
     reader.hidden = false;
     document.body.classList.add('reader-open');
     closeMobileNav();
-    if (readerClose) readerClose.focus();
+    if (readerSheet) {
+      readerSheet.focus({ preventScroll: true });
+    } else if (readerClose) {
+      readerClose.focus();
+    }
   }
 
   function closeReader() {
     if (!reader || reader.hidden) return;
+    stopReaderMedia();
     reader.hidden = true;
     document.body.classList.remove('reader-open');
     activeCaseId = null;
@@ -869,6 +973,7 @@
 
   function stepReader(delta) {
     if (!activeCaseId) return;
+    stopReaderMedia();
     var idx = CASE_ORDER.indexOf(activeCaseId);
     if (idx === -1) return;
     var nextIdx = (idx + delta + CASE_ORDER.length) % CASE_ORDER.length;
@@ -928,4 +1033,11 @@
       }
     }
   });
+  // Optional deep-link query support (?open=publicis|chargers|clippers|ai-ops)
+  try {
+    var openParam = new URLSearchParams(window.location.search).get('open');
+    if (openParam && CASE_STUDIES[openParam]) {
+      openReader(openParam, null);
+    }
+  } catch (e) {}
 })();
