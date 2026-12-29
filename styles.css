@@ -711,18 +711,18 @@ html[data-theme="dark"] .app-tile {
 }
 
 /* ==========================================================================
-   05. ABOUT, OFF THE CLOCK & INTERACTIVE BOOGIE
+   05. COMMUNITY & VOLUNTEER FLIP CARDS + OFF THE CLOCK & INTERACTIVE BOOGIE
    ========================================================================== */
 
 .about-bar .section-bar-left {
-  width: 100%;
+  flex: 1 1 360px;
 }
 
 .about-kicker-row {
   display: flex;
   align-items: center;
-  justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
   margin-bottom: 5px;
 }
 
@@ -743,44 +743,218 @@ html[data-theme="dark"] .night-whisper {
   color: var(--accent);
 }
 
-.about-grid {
+.volunteer-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(260px, 370px);
-  gap: 36px;
-  align-items: start;
-  margin-bottom: 24px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 26px;
 }
 
-.about-copy p {
-  margin: 0 0 14px;
-  font-size: 14.5px;
-  line-height: 1.68;
-  color: var(--ink-secondary);
+.flip-card {
+  perspective: 1200px;
+  min-height: 304px;
+  cursor: pointer;
+  outline: none;
 }
 
-.about-copy p:last-child {
-  margin-bottom: 0;
+.flip-card:focus-visible .flip-face {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
-.about-frame {
-  margin: 0;
-}
-
-.about-img {
+.flip-card-inner {
+  position: relative;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  object-position: 50% 45%;
-  border-radius: 10px;
-  border: 1px solid var(--border-strong);
-  box-shadow: var(--shadow-card);
+  height: 100%;
+  min-height: 304px;
+  transform-style: preserve-3d;
+  transition: transform 0.56s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.about-caption {
-  margin-top: 8px;
+.flip-card.is-flipped .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-face {
+  position: absolute;
+  inset: 0;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px 22px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.flip-card:hover .flip-front {
+  border-color: var(--accent-border);
+  background: var(--surface-hover);
+}
+
+.flip-back {
+  transform: rotateY(180deg);
+  border-color: var(--accent-border);
+}
+
+.flip-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.flip-kicker {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.flip-cue {
   font-family: var(--font-mono);
   font-size: 11px;
   color: var(--ink-muted);
+  transition: color 0.15s ease;
+}
+
+.flip-card:hover .flip-cue {
+  color: var(--ink);
+}
+
+.flip-brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 20px 0;
+}
+
+.flip-logo-plate {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+}
+
+.flip-logo {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.flip-brand-text {
+  min-width: 0;
+}
+
+.flip-org {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.flip-sub {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--ink-secondary);
+  line-height: 1.4;
+}
+
+.flip-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ink-secondary);
+}
+
+.flip-meta-strip strong {
+  font-weight: 500;
+  color: var(--ink-muted);
+  margin-right: 4px;
+}
+
+.flip-copy {
+  margin: 12px 0;
+  font-size: 13.5px;
+  line-height: 1.56;
+  color: var(--ink-secondary);
+}
+
+.flip-specs {
+  margin: 0;
+  border-top: 1px solid var(--border);
+}
+
+.flip-spec-row {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr);
+  gap: 10px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.flip-spec-row dt {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-muted);
+  padding-top: 1px;
+}
+
+.flip-spec-row dd {
+  margin: 0;
+  color: var(--ink);
+}
+
+.flip-back-foot {
+  padding-top: 10px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.flip-ext-link {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--accent);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.14s ease;
+}
+
+.flip-ext-link:hover {
+  border-bottom-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-card-inner {
+    transition: none;
+  }
 }
 
 .off-clock-wrap {
@@ -1476,9 +1650,8 @@ html[data-theme="light"] .boogie-card.is-toggled .boogie-photo {
     gap: 10px;
   }
 
-  .about-grid {
+  .volunteer-grid {
     grid-template-columns: 1fr;
-    gap: 22px;
   }
 
   .off-clock-wrap {
@@ -1566,6 +1739,25 @@ html[data-theme="light"] .boogie-card.is-toggled .boogie-photo {
   .work-thumb {
     width: 112px;
     height: 72px;
+  }
+
+  .flip-card,
+  .flip-card-inner {
+    min-height: 332px;
+  }
+
+  .flip-brand {
+    gap: 14px;
+  }
+
+  .flip-logo-plate {
+    width: 76px;
+    height: 76px;
+    padding: 8px;
+  }
+
+  .flip-org {
+    font-size: 17px;
   }
 
   .off-clock-grid {

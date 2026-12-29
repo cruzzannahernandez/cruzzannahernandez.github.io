@@ -1033,9 +1033,46 @@
       }
     }
   });
-  // Optional deep-link query support (?open=publicis|chargers|clippers|ai-ops)
+  /* ------------------------------------------------------------------------
+     Interactive Volunteer & Community 3D Flip Cards
+     ------------------------------------------------------------------------ */
+  var flipCards = document.querySelectorAll('[data-flip-card]');
+  for (var fc = 0; fc < flipCards.length; fc++) {
+    (function (card) {
+      function toggleFlip() {
+        var flipped = card.classList.toggle('is-flipped');
+        card.setAttribute('aria-pressed', flipped ? 'true' : 'false');
+      }
+
+      card.addEventListener('click', function (e) {
+        if (e.target && e.target.closest && e.target.closest('[data-stop-flip="true"]')) return;
+        toggleFlip();
+      });
+
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+          if (e.target && e.target.closest && e.target.closest('[data-stop-flip="true"]')) return;
+          e.preventDefault();
+          toggleFlip();
+        }
+      });
+    })(flipCards[fc]);
+  }
+
+  // Optional query support (?open=... or ?flip=hsba|caps|both)
   try {
-    var openParam = new URLSearchParams(window.location.search).get('open');
+    var urlParams = new URLSearchParams(window.location.search);
+    var flipParam = urlParams.get('flip');
+    if (flipParam) {
+      for (var fi = 0; fi < flipCards.length; fi++) {
+        var fId = flipCards[fi].getAttribute('data-flip-card');
+        if (flipParam === 'both' || flipParam === fId) {
+          flipCards[fi].classList.add('is-flipped');
+          flipCards[fi].setAttribute('aria-pressed', 'true');
+        }
+      }
+    }
+    var openParam = urlParams.get('open');
     if (openParam && CASE_STUDIES[openParam]) {
       openReader(openParam, null);
     }
