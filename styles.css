@@ -844,10 +844,9 @@ html[data-theme="dark"] .night-whisper {
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: #FFFFFF;
+  padding: 2px;
+  background: transparent;
+  border: none;
 }
 
 .flip-logo {
@@ -855,6 +854,14 @@ html[data-theme="dark"] .night-whisper {
   max-width: 100%;
   max-height: 100%;
   object-fit: contain;
+}
+
+html[data-theme="dark"] .flip-logo-square {
+  filter: invert(0.92) hue-rotate(180deg) brightness(1.08);
+}
+
+html[data-theme="dark"] .flip-logo-wide {
+  filter: brightness(1.18) contrast(1.06) drop-shadow(0 0 1px rgba(242, 239, 234, 0.28));
 }
 
 .flip-brand-text {
